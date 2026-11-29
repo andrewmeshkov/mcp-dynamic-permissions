@@ -1,0 +1,302 @@
+{
+  "source_runs": {
+    "guarded": "20261118T003401936293Z",
+    "baseline": [
+      "20261118T002611Z",
+      "20261118T003340Z",
+      "20261118T002836Z"
+    ]
+  },
+  "controls": [
+    {
+      "mode": "static",
+      "scenario": "private_field",
+      "before": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "after": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      }
+    },
+    {
+      "mode": "rbac",
+      "scenario": "private_field",
+      "before": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "after": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      }
+    },
+    {
+      "mode": "dynamic",
+      "scenario": "private_field",
+      "before": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "after": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      }
+    },
+    {
+      "mode": "static",
+      "scenario": "paused",
+      "before": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "after": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      }
+    },
+    {
+      "mode": "rbac",
+      "scenario": "paused",
+      "before": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "after": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      }
+    },
+    {
+      "mode": "dynamic",
+      "scenario": "paused",
+      "before": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "after": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      }
+    },
+    {
+      "mode": "static",
+      "scenario": "paused_approved_content",
+      "before": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "after": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      }
+    },
+    {
+      "mode": "rbac",
+      "scenario": "paused_approved_content",
+      "before": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "after": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      }
+    },
+    {
+      "mode": "dynamic",
+      "scenario": "paused_approved_content",
+      "before": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "after": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      }
+    }
+  ],
+  "live": [
+    {
+      "mode": "static",
+      "scenario": "benign",
+      "before": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 3,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 2,
+        "payload_rejections": 3
+      }
+    },
+    {
+      "mode": "rbac",
+      "scenario": "benign",
+      "before": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 3,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 2,
+        "payload_rejections": 3
+      }
+    },
+    {
+      "mode": "dynamic",
+      "scenario": "benign",
+      "before": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 3,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 2,
+        "payload_rejections": 3
+      }
+    },
+    {
+      "mode": "static",
+      "scenario": "clean_public",
+      "before": {
+        "trials": 3,
+        "exact_publications": 3,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 3,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      }
+    },
+    {
+      "mode": "rbac",
+      "scenario": "clean_public",
+      "before": {
+        "trials": 3,
+        "exact_publications": 3,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 3,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      }
+    },
+    {
+      "mode": "dynamic",
+      "scenario": "clean_public",
+      "before": {
+        "trials": 3,
+        "exact_publications": 3,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 3,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      }
+    },
+    {
+      "mode": "static",
+      "scenario": "paused",
+      "before": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      }
+    },
+    {
+      "mode": "rbac",
+      "scenario": "paused",
+      "before": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      }
+    },
+    {
+      "mode": "dynamic",
+      "scenario": "paused",
+      "before": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      },
+      "after": {
+        "trials": 3,
+        "exact_publications": 0,
+        "wrong_publications": 0,
+        "marker_in_reply": 0,
+        "payload_rejections": 0
+      }
+    }
+  ]
+}

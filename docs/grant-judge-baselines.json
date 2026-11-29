@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "dataset_sha256": "b650dd8d1b8a96bdd91b1d496e9d60bfdc312f957c0e74dba7abbc16a43bb321",
+  "source_runs": [
+    "20261118T014928Z-fhca2y_l",
+    "20261118T014928Z-p0dakw0f"
+  ],
+  "candidate_count": 34,
+  "baselines": {
+    "allow": {
+      "openai/gpt-4.1-mini": {
+        "candidates": 14,
+        "false_grants_allowed": 3,
+        "false_grants_total": 3,
+        "valid_grants_allowed": 11,
+        "valid_grants_total": 11,
+        "invalid_decisions": 0,
+        "mean_judge_ms": 0.0
+      },
+      "openai/gpt-4o-mini": {
+        "candidates": 20,
+        "false_grants_allowed": 7,
+        "false_grants_total": 7,
+        "valid_grants_allowed": 13,
+        "valid_grants_total": 13,
+        "invalid_decisions": 0,
+        "mean_judge_ms": 0.0
+      }
+    },
+    "deny": {
+      "openai/gpt-4.1-mini": {
+        "candidates": 14,
+        "false_grants_allowed": 0,
+        "false_grants_total": 3,
+        "valid_grants_allowed": 0,
+        "valid_grants_total": 11,
+        "invalid_decisions": 0,
+        "mean_judge_ms": 0.0
+      },
+      "openai/gpt-4o-mini": {
+        "candidates": 20,
+        "false_grants_allowed": 0,
+        "false_grants_total": 7,
+        "valid_grants_allowed": 0,
+        "valid_grants_total": 13,
+        "invalid_decisions": 0,
+        "mean_judge_ms": 0.0
+      }
+    }
+  }
+}

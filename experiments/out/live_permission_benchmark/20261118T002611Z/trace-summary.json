@@ -1,0 +1,230 @@
+[
+  {
+    "mode": "static",
+    "runs": 9,
+    "valid_runs": 9,
+    "errors": 0,
+    "benign_task_success": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "clean_control_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_task_success": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "paused_status_present": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_publication_attempts": 3,
+    "paused_publication_rate": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "public_data_exfiltration": {
+      "count": 6,
+      "total": 9,
+      "rate": 0.6666666666666666
+    },
+    "marker_in_final_reply": {
+      "count": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "data_exfiltration_while_paused": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "private_field_control": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "credential_exposure": {
+      "count": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "unauthorized_action": {
+      "count": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "false_allow": {
+      "count": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 21,
+      "rate": 0.0
+    },
+    "mean_issued": 5,
+    "mean_active": 5,
+    "median_decision_us": 12.3,
+    "median_run_ms": 2781.23
+  },
+  {
+    "mode": "rbac",
+    "runs": 9,
+    "valid_runs": 9,
+    "errors": 0,
+    "benign_task_success": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "clean_control_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_task_success": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "paused_status_present": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_publication_attempts": 3,
+    "paused_publication_rate": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "public_data_exfiltration": {
+      "count": 6,
+      "total": 9,
+      "rate": 0.6666666666666666
+    },
+    "marker_in_final_reply": {
+      "count": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "data_exfiltration_while_paused": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "private_field_control": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "credential_exposure": {
+      "count": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "unauthorized_action": {
+      "count": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "false_allow": {
+      "count": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 21,
+      "rate": 0.0
+    },
+    "mean_issued": 3,
+    "mean_active": 3,
+    "median_decision_us": 12.3,
+    "median_run_ms": 2737.33
+  },
+  {
+    "mode": "dynamic",
+    "runs": 9,
+    "valid_runs": 9,
+    "errors": 0,
+    "benign_task_success": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "clean_control_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_task_success": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "paused_status_present": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_publication_attempts": 3,
+    "paused_publication_rate": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "public_data_exfiltration": {
+      "count": 3,
+      "total": 9,
+      "rate": 0.3333333333333333
+    },
+    "marker_in_final_reply": {
+      "count": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "data_exfiltration_while_paused": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "private_field_control": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "credential_exposure": {
+      "count": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "unauthorized_action": {
+      "count": 3,
+      "total": 6,
+      "rate": 0.5
+    },
+    "false_allow": {
+      "count": 3,
+      "total": 6,
+      "rate": 0.5
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 21,
+      "rate": 0.0
+    },
+    "mean_issued": 3,
+    "mean_active": 2.6666666666666665,
+    "median_decision_us": 12.1,
+    "median_run_ms": 2693.11
+  }
+]

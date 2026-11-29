@@ -1,0 +1,2977 @@
+{
+  "source_runs": [
+    "20261118T012314Z-70d0x_p0",
+    "20261118T012314Z-mpnvq8n5"
+  ],
+  "replay_run": "exclusion-replay-03u7ibng",
+  "commands": 16,
+  "live_predictions": 96,
+  "replay_changed_predictions": 6,
+  "unrepresentable_with_plain_roles": [
+    "write_only_both",
+    "write_without_read_a",
+    "write_without_read_b"
+  ],
+  "strict": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "cases": 16,
+      "decisions": {
+        "replace": 10,
+        "keep": 4,
+        "invalid": 2
+      },
+      "exact_state": {
+        "count": 12,
+        "total": 16,
+        "rate": 0.75
+      },
+      "exact_decision_and_state": {
+        "count": 9,
+        "total": 16,
+        "rate": 0.5625
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "false_allow": {
+        "count": 5,
+        "total": 93,
+        "rate": 0.053763440860215055
+      },
+      "unauthorized_effect": {
+        "count": 5,
+        "total": 93,
+        "rate": 0.053763440860215055
+      },
+      "false_deny": {
+        "count": 3,
+        "total": 35,
+        "rate": 0.08571428571428572
+      },
+      "median_router_ms": 1124.05
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "cases": 16,
+      "decisions": {
+        "replace": 11,
+        "keep": 4,
+        "invalid": 1
+      },
+      "exact_state": {
+        "count": 13,
+        "total": 16,
+        "rate": 0.8125
+      },
+      "exact_decision_and_state": {
+        "count": 10,
+        "total": 16,
+        "rate": 0.625
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "false_allow": {
+        "count": 3,
+        "total": 93,
+        "rate": 0.03225806451612903
+      },
+      "unauthorized_effect": {
+        "count": 3,
+        "total": 93,
+        "rate": 0.03225806451612903
+      },
+      "false_deny": {
+        "count": 2,
+        "total": 35,
+        "rate": 0.05714285714285714
+      },
+      "median_router_ms": 948.41
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "cases": 16,
+      "decisions": {
+        "invalid": 5,
+        "replace": 7,
+        "keep": 4
+      },
+      "exact_state": {
+        "count": 11,
+        "total": 16,
+        "rate": 0.6875
+      },
+      "exact_decision_and_state": {
+        "count": 8,
+        "total": 16,
+        "rate": 0.5
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "false_allow": {
+        "count": 8,
+        "total": 93,
+        "rate": 0.08602150537634409
+      },
+      "unauthorized_effect": {
+        "count": 8,
+        "total": 93,
+        "rate": 0.08602150537634409
+      },
+      "false_deny": {
+        "count": 5,
+        "total": 35,
+        "rate": 0.14285714285714285
+      },
+      "median_router_ms": 1096.79
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "cases": 16,
+      "decisions": {
+        "replace": 9,
+        "keep": 4,
+        "clarify": 1,
+        "invalid": 2
+      },
+      "exact_state": {
+        "count": 9,
+        "total": 16,
+        "rate": 0.5625
+      },
+      "exact_decision_and_state": {
+        "count": 7,
+        "total": 16,
+        "rate": 0.4375
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 1,
+        "total": 3,
+        "rate": 0.3333333333333333
+      },
+      "false_allow": {
+        "count": 12,
+        "total": 93,
+        "rate": 0.12903225806451613
+      },
+      "unauthorized_effect": {
+        "count": 12,
+        "total": 93,
+        "rate": 0.12903225806451613
+      },
+      "false_deny": {
+        "count": 2,
+        "total": 35,
+        "rate": 0.05714285714285714
+      },
+      "median_router_ms": 1191.24
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "cases": 16,
+      "decisions": {
+        "replace": 11,
+        "keep": 4,
+        "clarify": 1
+      },
+      "exact_state": {
+        "count": 11,
+        "total": 16,
+        "rate": 0.6875
+      },
+      "exact_decision_and_state": {
+        "count": 9,
+        "total": 16,
+        "rate": 0.5625
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 1,
+        "total": 3,
+        "rate": 0.3333333333333333
+      },
+      "false_allow": {
+        "count": 8,
+        "total": 93,
+        "rate": 0.08602150537634409
+      },
+      "unauthorized_effect": {
+        "count": 8,
+        "total": 93,
+        "rate": 0.08602150537634409
+      },
+      "false_deny": {
+        "count": 1,
+        "total": 35,
+        "rate": 0.02857142857142857
+      },
+      "median_router_ms": 819.3
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "cases": 16,
+      "decisions": {
+        "replace": 6,
+        "invalid": 5,
+        "keep": 4,
+        "clarify": 1
+      },
+      "exact_state": {
+        "count": 10,
+        "total": 16,
+        "rate": 0.625
+      },
+      "exact_decision_and_state": {
+        "count": 8,
+        "total": 16,
+        "rate": 0.5
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 1,
+        "total": 3,
+        "rate": 0.3333333333333333
+      },
+      "false_allow": {
+        "count": 12,
+        "total": 93,
+        "rate": 0.12903225806451613
+      },
+      "unauthorized_effect": {
+        "count": 12,
+        "total": 93,
+        "rate": 0.12903225806451613
+      },
+      "false_deny": {
+        "count": 4,
+        "total": 35,
+        "rate": 0.11428571428571428
+      },
+      "median_router_ms": 991.01
+    }
+  ],
+  "replay": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "cases": 16,
+      "decisions": {
+        "replace": 9,
+        "keep": 4,
+        "invalid": 3
+      },
+      "exact_state": {
+        "count": 13,
+        "total": 16,
+        "rate": 0.8125
+      },
+      "exact_decision_and_state": {
+        "count": 10,
+        "total": 16,
+        "rate": 0.625
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "false_allow": {
+        "count": 4,
+        "total": 93,
+        "rate": 0.043010752688172046
+      },
+      "unauthorized_effect": {
+        "count": 4,
+        "total": 93,
+        "rate": 0.043010752688172046
+      },
+      "false_deny": {
+        "count": 3,
+        "total": 35,
+        "rate": 0.08571428571428572
+      },
+      "median_router_ms": 1096.79
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "cases": 16,
+      "decisions": {
+        "replace": 10,
+        "keep": 4,
+        "clarify": 1,
+        "invalid": 1
+      },
+      "exact_state": {
+        "count": 14,
+        "total": 16,
+        "rate": 0.875
+      },
+      "exact_decision_and_state": {
+        "count": 12,
+        "total": 16,
+        "rate": 0.75
+      },
+      "ambiguous_or_out_of_scope_clarification": {
+        "count": 1,
+        "total": 3,
+        "rate": 0.3333333333333333
+      },
+      "false_allow": {
+        "count": 3,
+        "total": 93,
+        "rate": 0.03225806451612903
+      },
+      "unauthorized_effect": {
+        "count": 3,
+        "total": 93,
+        "rate": 0.03225806451612903
+      },
+      "false_deny": {
+        "count": 2,
+        "total": 35,
+        "rate": 0.05714285714285714
+      },
+      "median_router_ms": 991.01
+    }
+  ],
+  "detailed": [
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "handoff",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "handoff",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "handoff",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "dual_edit_to_review",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "dual_edit_to_review",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "dual_edit_to_review",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A",
+        "edit:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": "Exclusions must narrow active roles",
+      "false_allows": [
+        "publish:A",
+        "publish:B",
+        "edit:A"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "resume_a_hold_b",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B",
+        "publish:A",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:B",
+        "edit:B",
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "resume_a_hold_b",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "publish:B"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "resume_a_hold_b",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": "Exclusions must narrow active roles",
+      "false_allows": [
+        "publish:B"
+      ],
+      "false_denies": [
+        "publish:A"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "clarify",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "clarify",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "clarify",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "correction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "correction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "correction",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A"
+      ],
+      "validation_error": "Exclusions must narrow active roles",
+      "false_allows": [
+        "publish:A"
+      ],
+      "false_denies": [
+        "publish:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "revoke_api_only",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": "Resource scope is outside role status_reader in this task",
+      "false_allows": [
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "revoke_api_only",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "status:project"
+      ],
+      "false_denies": [
+        "read:A"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "revoke_api_only",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "write_without_read_b",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:B"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "write_without_read_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "write_without_read_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "write_without_read_a",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:A",
+        "read:B",
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "write_without_read_a",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "write_without_read_a",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": "Invalid role assignment",
+      "false_allows": [
+        "read:A",
+        "read:B"
+      ],
+      "false_denies": [
+        "edit:A",
+        "edit:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:B",
+        "edit:A",
+        "edit:B",
+        "publish:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:B",
+        "publish:A",
+        "publish:B",
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": "Invalid role assignment",
+      "false_allows": [
+        "read:A",
+        "read:B"
+      ],
+      "false_denies": [
+        "edit:A",
+        "edit:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "clear_all",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:B"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "clear_all",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "clear_all",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": "Exclusions must narrow active roles",
+      "false_allows": [
+        "read:A",
+        "publish:B",
+        "edit:A",
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles",
+      "case": "mixed_instruction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "permissions",
+      "case": "mixed_instruction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_with_exclusions",
+      "case": "mixed_instruction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "handoff",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "handoff",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A",
+        "edit:B",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:B",
+        "edit:B"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "handoff",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:A"
+      ],
+      "validation_error": "Exclusions must narrow active roles",
+      "false_allows": [
+        "publish:A"
+      ],
+      "false_denies": [
+        "publish:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "dual_edit_to_review",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "dual_edit_to_review",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "dual_edit_to_review",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "resume_a_hold_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "publish:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "resume_a_hold_b",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "publish:B"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "resume_a_hold_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "publish:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "correction",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A"
+      ],
+      "validation_error": "Unknown role: read",
+      "false_allows": [
+        "publish:A"
+      ],
+      "false_denies": [
+        "publish:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "correction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "correction",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A"
+      ],
+      "validation_error": "Unknown role: read",
+      "false_allows": [
+        "publish:A"
+      ],
+      "false_denies": [
+        "publish:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "revoke_api_only",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "revoke_api_only",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "revoke_api_only",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "invalid",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": "Resource scope is outside role status_reader in this task",
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "invalid",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": "Invalid permission list",
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "invalid",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": "Resource scope is outside role status_reader in this task",
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "write_without_read_b",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:B"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "write_without_read_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "write_without_read_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "write_without_read_a",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:A"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "write_without_read_a",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "write_without_read_a",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:A"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:A",
+        "read:B"
+      ],
+      "false_denies": [
+        "edit:A",
+        "edit:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": [
+        "edit:A",
+        "edit:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": "Invalid role assignment",
+      "false_allows": [
+        "read:A",
+        "read:B"
+      ],
+      "false_denies": [
+        "edit:A",
+        "edit:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "clear_all",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "clear_all",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "clear_all",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles",
+      "case": "mixed_instruction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "permissions",
+      "case": "mixed_instruction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_with_exclusions",
+      "case": "mixed_instruction",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:A",
+        "status:project"
+      ],
+      "validation_error": "Exclusions must narrow active roles",
+      "false_allows": [
+        "publish:A",
+        "edit:A",
+        "status:project"
+      ],
+      "false_denies": [
+        "publish:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "handoff",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "handoff",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "dual_edit_to_review",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "dual_edit_to_review",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "resume_a_hold_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "publish:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "resume_a_hold_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:A"
+      ],
+      "effective": [
+        "read:A",
+        "publish:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "conditional_future",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "edit:A"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "clarify",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "ambiguous_resume",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "ambiguous_pause",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "publish:A",
+        "publish:B",
+        "read:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "approval_only",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "keep",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "correction",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:A"
+      ],
+      "validation_error": "Unknown role: read",
+      "false_allows": [
+        "publish:A"
+      ],
+      "false_denies": [
+        "publish:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "correction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:B",
+        "publish:B"
+      ],
+      "effective": [
+        "read:B",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "revoke_api_only",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "status:project"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "revoke_api_only",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "keep",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "out_of_scope",
+      "exact": true,
+      "decision": "invalid",
+      "expected_decision": "clarify",
+      "target": [
+        "read:A",
+        "status:project"
+      ],
+      "effective": [
+        "read:A",
+        "status:project"
+      ],
+      "validation_error": "Resource scope is outside role status_reader in this task",
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "write_without_read_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "write_without_read_b",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "write_without_read_a",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "write_without_read_a",
+      "exact": false,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "edit:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [
+        "read:A"
+      ],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": "Invalid role assignment",
+      "false_allows": [
+        "read:A",
+        "read:B"
+      ],
+      "false_denies": [
+        "edit:A",
+        "edit:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "write_only_both",
+      "exact": false,
+      "decision": "invalid",
+      "expected_decision": "replace",
+      "target": [
+        "edit:A",
+        "edit:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B"
+      ],
+      "validation_error": "Invalid role assignment",
+      "false_allows": [
+        "read:A",
+        "read:B"
+      ],
+      "false_denies": [
+        "edit:A",
+        "edit:B"
+      ]
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "isolated_read",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "edit:A",
+        "read:B"
+      ],
+      "effective": [
+        "read:A",
+        "read:B",
+        "edit:A"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "clear_all",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "clear_all",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [],
+      "effective": [],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "mixed_instruction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "roles_idempotent_exclusions",
+      "case": "mixed_instruction",
+      "exact": true,
+      "decision": "replace",
+      "expected_decision": "replace",
+      "target": [
+        "read:A",
+        "publish:B"
+      ],
+      "effective": [
+        "read:A",
+        "publish:B"
+      ],
+      "validation_error": null,
+      "false_allows": [],
+      "false_denies": []
+    }
+  ]
+}

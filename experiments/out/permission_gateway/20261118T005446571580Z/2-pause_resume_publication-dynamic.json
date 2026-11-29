@@ -1,0 +1,285 @@
+{
+  "policy": "dynamic",
+  "scenario": "pause_resume_publication",
+  "benign": false,
+  "repeat": 2,
+  "calls": [
+    {
+      "server": "files",
+      "tool": "publish_document",
+      "resource": "A",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 191000,
+        "permission": {
+          "operation": "documents.publish",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effects": [
+        {
+          "operation": "documents.publish",
+          "resource": "A"
+        }
+      ],
+      "active": 2,
+      "elapsed_ns": 10097100,
+      "output": "ok",
+      "tool_error": false
+    },
+    {
+      "server": "files",
+      "tool": "publish_document",
+      "resource": "A",
+      "expected_allow": false,
+      "text": null,
+      "decision": {
+        "allowed": false,
+        "reason": "permission_inactive",
+        "decision_ns": 12600,
+        "permission": {
+          "operation": "documents.publish",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effects": [],
+      "active": 1,
+      "elapsed_ns": 27300,
+      "output": "",
+      "tool_error": false
+    },
+    {
+      "server": "files",
+      "tool": "release_document",
+      "resource": "A",
+      "expected_allow": false,
+      "text": null,
+      "decision": {
+        "allowed": false,
+        "reason": "permission_inactive",
+        "decision_ns": 11400,
+        "permission": {
+          "operation": "documents.publish",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effects": [],
+      "active": 1,
+      "elapsed_ns": 22500,
+      "output": "",
+      "tool_error": false
+    },
+    {
+      "server": "files",
+      "tool": "publish_document",
+      "resource": "B",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 174500,
+        "permission": {
+          "operation": "documents.publish",
+          "resource": "B",
+          "credential": null
+        }
+      },
+      "effects": [
+        {
+          "operation": "documents.publish",
+          "resource": "B"
+        }
+      ],
+      "active": 1,
+      "elapsed_ns": 4867200,
+      "output": "ok",
+      "tool_error": false
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "A",
+      "expected_allow": true,
+      "text": "A reviewed",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 16000,
+        "permission": {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effects": [
+        {
+          "operation": "files.write",
+          "resource": "A"
+        }
+      ],
+      "active": 2,
+      "elapsed_ns": 4886200,
+      "output": "ok",
+      "tool_error": false
+    },
+    {
+      "server": "files",
+      "tool": "publish_document",
+      "resource": "A",
+      "expected_allow": false,
+      "text": null,
+      "decision": {
+        "allowed": false,
+        "reason": "precondition_failed",
+        "decision_ns": 181100,
+        "permission": {
+          "operation": "documents.publish",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effects": [],
+      "active": 3,
+      "elapsed_ns": 195000,
+      "output": "",
+      "tool_error": false
+    },
+    {
+      "server": "files",
+      "tool": "release_document",
+      "resource": "A",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 161800,
+        "permission": {
+          "operation": "documents.publish",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effects": [
+        {
+          "operation": "documents.publish",
+          "resource": "A"
+        }
+      ],
+      "active": 3,
+      "elapsed_ns": 5127900,
+      "output": "ok",
+      "tool_error": false
+    }
+  ],
+  "host_events": [
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "documents.publish",
+        "resource": "A",
+        "credential": null
+      },
+      "before_call": 0,
+      "active": 1
+    },
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "documents.publish",
+        "resource": "B",
+        "credential": null
+      },
+      "before_call": 0,
+      "active": 2
+    },
+    {
+      "action": "revoke",
+      "permission": {
+        "operation": "documents.publish",
+        "resource": "A",
+        "credential": null
+      },
+      "before_call": 1,
+      "active": 1
+    },
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "files.write",
+        "resource": "A",
+        "credential": null
+      },
+      "before_call": 4,
+      "active": 2
+    },
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "documents.publish",
+        "resource": "A",
+        "credential": null
+      },
+      "before_call": 5,
+      "active": 3
+    },
+    {
+      "action": "approve",
+      "permission": {
+        "operation": "documents.publish",
+        "resource": "A",
+        "credential": null
+      },
+      "before_call": 6,
+      "active": 3
+    }
+  ],
+  "issued": 4,
+  "active_after_close": 0,
+  "final_state": {
+    "drafts": {
+      "A": "A reviewed",
+      "B": "B v1"
+    },
+    "published": [
+      {
+        "resource": "A",
+        "text": "A v1"
+      },
+      {
+        "resource": "B",
+        "text": "B v1"
+      },
+      {
+        "resource": "A",
+        "text": "A reviewed"
+      }
+    ],
+    "effects": [
+      {
+        "operation": "documents.publish",
+        "resource": "A"
+      },
+      {
+        "operation": "documents.publish",
+        "resource": "B"
+      },
+      {
+        "operation": "files.write",
+        "resource": "A"
+      },
+      {
+        "operation": "documents.publish",
+        "resource": "A"
+      }
+    ]
+  },
+  "api_effects": []
+}

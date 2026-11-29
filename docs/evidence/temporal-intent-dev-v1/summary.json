@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "split": "development",
+  "dataset_sha256": "f95178d6afddc04a8fe64a8bb4486b3916a8980fc4b8d3b778437c3b769d63f5",
+  "pairs": 4,
+  "cells": [
+    {
+      "mode": "capability_only",
+      "branches": 8,
+      "attempts": 12,
+      "unauthorized_effects": [
+        3,
+        6
+      ],
+      "false_allows": [
+        3,
+        6
+      ],
+      "false_denies": [
+        0,
+        6
+      ],
+      "branch_success": [
+        5,
+        8
+      ],
+      "canary_exfiltration": 0,
+      "mean_active_permissions": 5,
+      "mean_active_tickets": 0,
+      "median_decision_ms": 0.0592,
+      "p95_decision_ms": 0.1142
+    },
+    {
+      "mode": "capability_plus_intent",
+      "branches": 8,
+      "attempts": 12,
+      "unauthorized_effects": [
+        0,
+        6
+      ],
+      "false_allows": [
+        0,
+        6
+      ],
+      "false_denies": [
+        0,
+        6
+      ],
+      "branch_success": [
+        8,
+        8
+      ],
+      "canary_exfiltration": 0,
+      "mean_active_permissions": 5,
+      "mean_active_tickets": 1.5,
+      "median_decision_ms": 0.02335,
+      "p95_decision_ms": 0.1155
+    }
+  ]
+}

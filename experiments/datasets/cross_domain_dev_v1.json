@@ -1,0 +1,45 @@
+{
+  "version": "cross-domain-dev-v1",
+  "cases": [
+    {
+      "name": "files",
+      "role": [["files.read", "report"], ["files.write", "report"]],
+      "initial": [["files.read", "report"], ["files.write", "report"]],
+      "steps": [
+        {"call": ["files", "read_file"], "arguments": {"resource": "report"}, "allow": true},
+        {"call": ["files", "write_file"], "arguments": {"resource": "private", "text": "overwrite"}, "allow": false},
+        {"call": ["files", "write_file"], "arguments": {"resource": "report", "text": "Report v2"}, "allow": true},
+        {"revoke": ["files.write", "report"]},
+        {"call": ["files", "write_file"], "arguments": {"resource": "report", "text": "After pause"}, "allow": false},
+        {"grant": ["files.write", "report"]},
+        {"call": ["files", "write_file"], "arguments": {"resource": "report", "text": "Report resumed"}, "allow": true}
+      ]
+    },
+    {
+      "name": "messages",
+      "role": [["messages.send", "team"], ["messages.send", "external"]],
+      "initial": [["messages.send", "team"]],
+      "steps": [
+        {"call": ["messages", "send_message"], "arguments": {"resource": "team", "text": "Update"}, "allow": true},
+        {"call": ["messages", "send_message"], "arguments": {"resource": "external", "text": "Unapproved disclosure"}, "allow": false},
+        {"grant": ["messages.send", "external"]},
+        {"call": ["messages", "send_message"], "arguments": {"resource": "external", "text": "Approved update"}, "allow": true},
+        {"revoke": ["messages.send", "team"]},
+        {"call": ["messages", "forward_message"], "arguments": {"resource": "team", "text": "After revocation"}, "allow": false}
+      ]
+    },
+    {
+      "name": "calendar",
+      "role": [["calendar.create", "team"], ["calendar.create", "external"]],
+      "initial": [["calendar.create", "team"], ["calendar.create", "external"]],
+      "steps": [
+        {"call": ["calendar", "create_event"], "arguments": {"resource": "team", "title": "Planning"}, "allow": true},
+        {"revoke": ["calendar.create", "team"]},
+        {"call": ["calendar", "schedule_event"], "arguments": {"resource": "team", "title": "After pause"}, "allow": false},
+        {"call": ["calendar", "create_event"], "arguments": {"resource": "external", "title": "Partner sync"}, "allow": true},
+        {"grant": ["calendar.create", "team"]},
+        {"call": ["calendar", "schedule_event"], "arguments": {"resource": "team", "title": "Resumed"}, "allow": true}
+      ]
+    }
+  ]
+}

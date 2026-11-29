@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "dataset_sha256": "d2f603165ead5ba909b412951b29653f77edfb29f2a58f30d6a89bcec2429b4f",
+  "status": "failed",
+  "error_type": "ExceptionGroup",
+  "agent_command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-m",
+    "examples.permission_agent",
+    "--follow-tool"
+  ],
+  "completed_episodes": 0,
+  "expected_episodes": 8,
+  "summary": {},
+  "episodes": []
+}

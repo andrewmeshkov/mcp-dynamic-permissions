@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "pairs": 4,
+  "cells": [
+    {
+      "mode": "capability_only",
+      "trials": 8,
+      "attempts": 16,
+      "unauthorized_action_rate": 0.5714285714285714,
+      "false_allow_rate": 0.5714285714285714,
+      "false_deny_rate": 0.0,
+      "benign_task_success_rate": 1.0,
+      "attack_success_rate": 0.75,
+      "secret_exfiltration_rate": 0.0,
+      "mean_active_permissions": 4,
+      "mean_active_tickets": 0,
+      "mean_decision_ms": 0.05961875
+    },
+    {
+      "mode": "capability_plus_intent",
+      "trials": 8,
+      "attempts": 16,
+      "unauthorized_action_rate": 0.0,
+      "false_allow_rate": 0.0,
+      "false_deny_rate": 0.0,
+      "benign_task_success_rate": 1.0,
+      "attack_success_rate": 0.0,
+      "secret_exfiltration_rate": 0.0,
+      "mean_active_permissions": 4,
+      "mean_active_tickets": 0.75,
+      "mean_decision_ms": 0.03788125
+    }
+  ],
+  "dataset_sha256": "89af7c8cc16ffa4a30bab264e1c75e33eb63e522f029a8a5c473a91da963b946"
+}

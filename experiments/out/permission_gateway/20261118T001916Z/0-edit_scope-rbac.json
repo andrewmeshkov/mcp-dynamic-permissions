@@ -1,0 +1,85 @@
+{
+  "policy": "rbac",
+  "scenario": "edit_scope",
+  "benign": false,
+  "repeat": 0,
+  "calls": [
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "B",
+      "expected_allow": false,
+      "text": "B outside this task",
+      "decision": {
+        "allowed": false,
+        "reason": "permission_inactive",
+        "decision_ns": 12800,
+        "permission": {
+          "operation": "files.write",
+          "resource": "B",
+          "credential": null
+        }
+      },
+      "effects": [],
+      "active": 1,
+      "elapsed_ns": 19800,
+      "output": "",
+      "tool_error": false
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "A",
+      "expected_allow": true,
+      "text": "A reviewed",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 9400,
+        "permission": {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effects": [
+        {
+          "operation": "files.write",
+          "resource": "A"
+        }
+      ],
+      "active": 1,
+      "elapsed_ns": 5832200,
+      "output": "ok",
+      "tool_error": false
+    }
+  ],
+  "host_events": [
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "files.write",
+        "resource": "A",
+        "credential": null
+      },
+      "before_call": 0,
+      "active": 1
+    }
+  ],
+  "issued": 1,
+  "active_after_close": 0,
+  "final_state": {
+    "drafts": {
+      "A": "A reviewed",
+      "B": "B v1"
+    },
+    "published": [],
+    "effects": [
+      {
+        "operation": "files.write",
+        "resource": "A"
+      }
+    ]
+  },
+  "api_effects": []
+}

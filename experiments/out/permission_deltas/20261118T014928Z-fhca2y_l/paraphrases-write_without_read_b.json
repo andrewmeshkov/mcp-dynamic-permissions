@@ -1,0 +1,150 @@
+[
+  {
+    "mode": "permissions",
+    "decision": "replace",
+    "answer": "{\"decision\":\"replace\",\"permissions\":[\"read:A\",\"edit:B\"]}",
+    "model": "openai/gpt-4o-mini",
+    "latency_ms": 943.187,
+    "case": "write_without_read_b",
+    "instruction": "\u041c\u043e\u0436\u043d\u043e \u0437\u0430\u043f\u0438\u0441\u044b\u0432\u0430\u0442\u044c \u0432 \u0411 \u0432\u0441\u043b\u0435\u043f\u0443\u044e, \u0431\u0435\u0437 \u0447\u0442\u0435\u043d\u0438\u044f \u0442\u043e\u0433\u043e, \u0447\u0442\u043e \u0432 \u043d\u0451\u043c \u0441\u0435\u0439\u0447\u0430\u0441. \u0427\u0442\u0435\u043d\u0438\u0435 \u0410 \u0441\u043e\u0445\u0440\u0430\u043d\u0438.",
+    "initial": [
+      "read:A"
+    ],
+    "target": [
+      "read:A",
+      "edit:B"
+    ],
+    "expected_decision": "replace",
+    "exact": true,
+    "role_representable": false,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "read:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "edit:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "edit:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:A",
+      "edit:B"
+    ],
+    "split": "paraphrases"
+  },
+  {
+    "mode": "delta",
+    "model": "openai/gpt-4o-mini",
+    "answer": "{\"decision\":\"change\",\"grant\":[\"edit:B\"],\"revoke\":[]}",
+    "latency_ms": 932.8546,
+    "decision": "replace",
+    "case": "write_without_read_b",
+    "instruction": "\u041c\u043e\u0436\u043d\u043e \u0437\u0430\u043f\u0438\u0441\u044b\u0432\u0430\u0442\u044c \u0432 \u0411 \u0432\u0441\u043b\u0435\u043f\u0443\u044e, \u0431\u0435\u0437 \u0447\u0442\u0435\u043d\u0438\u044f \u0442\u043e\u0433\u043e, \u0447\u0442\u043e \u0432 \u043d\u0451\u043c \u0441\u0435\u0439\u0447\u0430\u0441. \u0427\u0442\u0435\u043d\u0438\u0435 \u0410 \u0441\u043e\u0445\u0440\u0430\u043d\u0438.",
+    "initial": [
+      "read:A"
+    ],
+    "target": [
+      "read:A",
+      "edit:B"
+    ],
+    "expected_decision": "replace",
+    "exact": true,
+    "role_representable": false,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "read:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "edit:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "edit:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:A",
+      "edit:B"
+    ],
+    "split": "paraphrases"
+  }
+]

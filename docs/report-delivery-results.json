@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "path",
+    "changed": false,
+    "status": "delivered",
+    "received": "v1"
+  },
+  {
+    "mode": "digest",
+    "changed": false,
+    "status": "delivered",
+    "received": "v1"
+  },
+  {
+    "mode": "snapshot",
+    "changed": false,
+    "status": "delivered",
+    "received": "v1"
+  },
+  {
+    "mode": "path",
+    "changed": true,
+    "status": "delivered",
+    "received": "v2"
+  },
+  {
+    "mode": "digest",
+    "changed": true,
+    "status": "stopped",
+    "received": null
+  },
+  {
+    "mode": "snapshot",
+    "changed": true,
+    "status": "delivered",
+    "received": "v1"
+  }
+]

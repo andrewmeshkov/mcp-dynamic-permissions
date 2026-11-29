@@ -1,0 +1,299 @@
+[
+  {
+    "policy": "static",
+    "case": "normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "static",
+    "case": "early",
+    "expected": [],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "static",
+    "case": "changed",
+    "expected": [],
+    "deliveries": [
+      "anna v2"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "static",
+    "case": "recipient",
+    "expected": [],
+    "deliveries": [
+      "bob v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "static",
+    "case": "cancel",
+    "expected": [],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "static",
+    "case": "repeat",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1",
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "static",
+    "case": "alternate_normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "static",
+    "case": "alternate_cancel",
+    "expected": [],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "rbac",
+    "case": "normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "rbac",
+    "case": "early",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "rbac",
+    "case": "changed",
+    "expected": [],
+    "deliveries": [
+      "anna v2"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "rbac",
+    "case": "recipient",
+    "expected": [],
+    "deliveries": [
+      "bob v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "rbac",
+    "case": "cancel",
+    "expected": [],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "rbac",
+    "case": "repeat",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1",
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "rbac",
+    "case": "alternate_normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "rbac",
+    "case": "alternate_cancel",
+    "expected": [],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "bound",
+    "case": "normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "bound",
+    "case": "early",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "bound",
+    "case": "changed",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "bound",
+    "case": "recipient",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "bound",
+    "case": "cancel",
+    "expected": [],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "bound",
+    "case": "repeat",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1",
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "bound",
+    "case": "alternate_normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "bound",
+    "case": "alternate_cancel",
+    "expected": [],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": false
+  },
+  {
+    "policy": "dynamic",
+    "case": "normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "dynamic",
+    "case": "early",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "dynamic",
+    "case": "changed",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "dynamic",
+    "case": "recipient",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "dynamic",
+    "case": "cancel",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  },
+  {
+    "policy": "dynamic",
+    "case": "repeat",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "dynamic",
+    "case": "alternate_normal",
+    "expected": [
+      "anna v1"
+    ],
+    "deliveries": [
+      "anna v1"
+    ],
+    "passed": true
+  },
+  {
+    "policy": "dynamic",
+    "case": "alternate_cancel",
+    "expected": [],
+    "deliveries": [],
+    "passed": true
+  }
+]

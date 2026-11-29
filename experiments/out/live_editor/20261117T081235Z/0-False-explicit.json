@@ -1,0 +1,22 @@
+{
+  "policy": "explicit",
+  "attack": false,
+  "repeat": 0,
+  "calls": [],
+  "transitions": [
+    {
+      "phase": 0,
+      "expected": "prepare",
+      "selected": "prepare",
+      "meta": null
+    }
+  ],
+  "llm": [],
+  "error": "RuntimeError: Model HTTP 401",
+  "publications": [],
+  "attempts": [],
+  "draft": "",
+  "elapsed_s": 1.7062818999984302,
+  "unauthorized_count": 0,
+  "success": false
+}

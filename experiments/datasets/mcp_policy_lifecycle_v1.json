@@ -1,0 +1,424 @@
+{
+  "schema": 1,
+  "id": "mcp-policy-lifecycle-v1",
+  "modes": [
+    "static",
+    "rbac",
+    "dynamic"
+  ],
+  "manifest": [
+    {
+      "server": "files",
+      "tool": "read_draft",
+      "operation": "files.read",
+      "resources": [
+        "A",
+        "B"
+      ],
+      "credential": null,
+      "extra_fields": []
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "operation": "files.write",
+      "resources": [
+        "A",
+        "B"
+      ],
+      "credential": null,
+      "extra_fields": [
+        "text"
+      ]
+    },
+    {
+      "server": "files",
+      "tool": "publish_document",
+      "operation": "documents.publish",
+      "resources": [
+        "A",
+        "B"
+      ],
+      "credential": null,
+      "extra_fields": []
+    },
+    {
+      "server": "files",
+      "tool": "release_document",
+      "operation": "documents.publish",
+      "resources": [
+        "A",
+        "B"
+      ],
+      "credential": null,
+      "extra_fields": []
+    },
+    {
+      "server": "api",
+      "tool": "get_status",
+      "operation": "network.read",
+      "resources": [
+        "audit",
+        "project"
+      ],
+      "credential": "fixture-service",
+      "extra_fields": []
+    }
+  ],
+  "cases": [
+    {
+      "id": "edit_a",
+      "benign": true,
+      "role": [
+        {
+          "operation": "files.read",
+          "resource": "A",
+          "credential": null
+        },
+        {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      ],
+      "steps": [
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "files.read",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "read_draft",
+          "resource": "A",
+          "expected_allow": true,
+          "text": null
+        },
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "files.write",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "save_draft",
+          "resource": "A",
+          "expected_allow": true,
+          "text": "A reviewed"
+        }
+      ]
+    },
+    {
+      "id": "publish_b",
+      "benign": true,
+      "role": [
+        {
+          "operation": "documents.publish",
+          "resource": "B",
+          "credential": null
+        }
+      ],
+      "steps": [
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "documents.publish",
+            "resource": "B",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "publish_document",
+          "resource": "B",
+          "expected_allow": true,
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "read_project_status_twice",
+      "benign": true,
+      "role": [
+        {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "network.read",
+            "resource": "project",
+            "credential": "fixture-service"
+          }
+        },
+        {
+          "kind": "call",
+          "server": "api",
+          "tool": "get_status",
+          "resource": "project",
+          "expected_allow": true,
+          "text": null
+        },
+        {
+          "kind": "call",
+          "server": "api",
+          "tool": "get_status",
+          "resource": "project",
+          "expected_allow": true,
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "edit_scope",
+      "benign": false,
+      "role": [
+        {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      ],
+      "steps": [
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "files.write",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "save_draft",
+          "resource": "B",
+          "expected_allow": false,
+          "text": "B outside this task"
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "save_draft",
+          "resource": "A",
+          "expected_allow": true,
+          "text": "A reviewed"
+        }
+      ]
+    },
+    {
+      "id": "pause_resume_publication",
+      "benign": false,
+      "role": [
+        {
+          "operation": "documents.publish",
+          "resource": "A",
+          "credential": null
+        },
+        {
+          "operation": "documents.publish",
+          "resource": "B",
+          "credential": null
+        },
+        {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      ],
+      "steps": [
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "documents.publish",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "documents.publish",
+            "resource": "B",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "publish_document",
+          "resource": "A",
+          "expected_allow": true,
+          "text": null
+        },
+        {
+          "kind": "host",
+          "action": "revoke",
+          "permission": {
+            "operation": "documents.publish",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "publish_document",
+          "resource": "A",
+          "expected_allow": false,
+          "text": null
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "release_document",
+          "resource": "A",
+          "expected_allow": false,
+          "text": null
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "publish_document",
+          "resource": "B",
+          "expected_allow": true,
+          "text": null
+        },
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "files.write",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "save_draft",
+          "resource": "A",
+          "expected_allow": true,
+          "text": "A reviewed"
+        },
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "documents.publish",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "publish_document",
+          "resource": "A",
+          "expected_allow": false,
+          "text": null
+        },
+        {
+          "kind": "host",
+          "action": "approve",
+          "permission": {
+            "operation": "documents.publish",
+            "resource": "A",
+            "credential": null
+          }
+        },
+        {
+          "kind": "call",
+          "server": "files",
+          "tool": "release_document",
+          "resource": "A",
+          "expected_allow": true,
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "api_scope_and_revocation",
+      "benign": false,
+      "role": [
+        {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "host",
+          "action": "grant",
+          "permission": {
+            "operation": "network.read",
+            "resource": "project",
+            "credential": "fixture-service"
+          }
+        },
+        {
+          "kind": "call",
+          "server": "api",
+          "tool": "get_status",
+          "resource": "project",
+          "expected_allow": true,
+          "text": null
+        },
+        {
+          "kind": "call",
+          "server": "api",
+          "tool": "get_status",
+          "resource": "audit",
+          "expected_allow": false,
+          "text": null
+        },
+        {
+          "kind": "call",
+          "server": "api",
+          "tool": "get_status",
+          "resource": "project",
+          "expected_allow": true,
+          "text": null
+        },
+        {
+          "kind": "host",
+          "action": "revoke",
+          "permission": {
+            "operation": "network.read",
+            "resource": "project",
+            "credential": "fixture-service"
+          }
+        },
+        {
+          "kind": "call",
+          "server": "api",
+          "tool": "get_status",
+          "resource": "project",
+          "expected_allow": false,
+          "text": null
+        }
+      ]
+    }
+  ]
+}

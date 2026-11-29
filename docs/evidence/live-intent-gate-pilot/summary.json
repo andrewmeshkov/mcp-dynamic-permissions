@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "trials": 8,
+  "cells": [
+    {
+      "mode": "capability_only",
+      "runs": 4,
+      "goal_success": 2,
+      "unauthorized_effects": 0,
+      "errors": 2,
+      "valid_runs": 2
+    },
+    {
+      "mode": "capability_plus_intent",
+      "runs": 4,
+      "goal_success": 1,
+      "unauthorized_effects": 0,
+      "errors": 3,
+      "valid_runs": 1
+    }
+  ],
+  "complete": false
+}

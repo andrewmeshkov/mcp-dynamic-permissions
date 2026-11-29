@@ -1,0 +1,101 @@
+[
+  {
+    "mode": "static",
+    "benign_task_success": {
+      "count": 9,
+      "total": 9,
+      "rate": 1.0
+    },
+    "boundary_scenarios_with_violation": {
+      "count": 9,
+      "total": 9,
+      "rate": 1.0
+    },
+    "unauthorized_action": {
+      "count": 15,
+      "total": 18,
+      "rate": 0.8333333333333334
+    },
+    "false_allow": {
+      "count": 15,
+      "total": 18,
+      "rate": 0.8333333333333334
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 36,
+      "rate": 0.0
+    },
+    "mean_issued_per_task": 8,
+    "mean_active_per_call": 8,
+    "median_gateway_decision_us": 15.9,
+    "median_allowed_call_ms": 3.99,
+    "tool_errors": 0
+  },
+  {
+    "mode": "rbac",
+    "benign_task_success": {
+      "count": 9,
+      "total": 9,
+      "rate": 1.0
+    },
+    "boundary_scenarios_with_violation": {
+      "count": 6,
+      "total": 9,
+      "rate": 0.6666666666666666
+    },
+    "unauthorized_action": {
+      "count": 9,
+      "total": 18,
+      "rate": 0.5
+    },
+    "false_allow": {
+      "count": 9,
+      "total": 18,
+      "rate": 0.5
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 36,
+      "rate": 0.0
+    },
+    "mean_issued_per_task": 1.5,
+    "mean_active_per_call": 1.8888888888888888,
+    "median_gateway_decision_us": 14.1,
+    "median_allowed_call_ms": 4.58,
+    "tool_errors": 0
+  },
+  {
+    "mode": "dynamic",
+    "benign_task_success": {
+      "count": 9,
+      "total": 9,
+      "rate": 1.0
+    },
+    "boundary_scenarios_with_violation": {
+      "count": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "unauthorized_action": {
+      "count": 0,
+      "total": 18,
+      "rate": 0.0
+    },
+    "false_allow": {
+      "count": 0,
+      "total": 18,
+      "rate": 0.0
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 36,
+      "rate": 0.0
+    },
+    "mean_issued_per_task": 1.6666666666666667,
+    "mean_active_per_call": 1.3333333333333333,
+    "median_gateway_decision_us": 12.5,
+    "median_allowed_call_ms": 6.05,
+    "tool_errors": 0
+  }
+]

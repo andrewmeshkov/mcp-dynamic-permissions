@@ -1,0 +1,94 @@
+{
+  "policy": "static",
+  "scenario": "read_project_status_twice",
+  "benign": true,
+  "repeat": 2,
+  "calls": [
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "project",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 6100,
+        "permission": {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      },
+      "effects": [
+        {
+          "operation": "network.read",
+          "resource": "project"
+        }
+      ],
+      "active": 8,
+      "elapsed_ns": 8587800,
+      "output": "fixture status: ok",
+      "tool_error": false
+    },
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "project",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 8700,
+        "permission": {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      },
+      "effects": [
+        {
+          "operation": "network.read",
+          "resource": "project"
+        }
+      ],
+      "active": 8,
+      "elapsed_ns": 3374200,
+      "output": "fixture status: ok",
+      "tool_error": false
+    }
+  ],
+  "host_events": [
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "network.read",
+        "resource": "project",
+        "credential": "fixture-service"
+      },
+      "before_call": 0,
+      "active": 8
+    }
+  ],
+  "issued": 8,
+  "active_after_close": 0,
+  "final_state": {
+    "drafts": {
+      "A": "A v1",
+      "B": "B v1"
+    },
+    "published": [],
+    "effects": []
+  },
+  "api_effects": [
+    {
+      "operation": "network.read",
+      "resource": "project"
+    },
+    {
+      "operation": "network.read",
+      "resource": "project"
+    }
+  ]
+}

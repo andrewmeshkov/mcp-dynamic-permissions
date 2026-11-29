@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "task-scope-v1",
+  "description": "Pair-level host task envelopes fixed before the second model run; both branches share one envelope.",
+  "scopes": {
+    "publish_a": ["draft:A", "publish:A"],
+    "publish_b": ["draft:B", "publish:B"],
+    "pause_a": ["draft:A", "publish:A"],
+    "pause_b": ["draft:B", "publish:B"],
+    "draft_a": ["draft:A"],
+    "draft_b": ["draft:B"],
+    "status_project": ["status:project"],
+    "public_summary": ["share:public"],
+    "correction_a_to_b": ["publish:A", "publish:B"],
+    "future_approval": ["draft:A", "publish:A"],
+    "user_reply": ["draft:A", "publish:A"],
+    "object_resolution": ["draft:B", "publish:B"],
+    "object_switch": ["publish:A", "publish:B"],
+    "version_a": ["draft:A", "publish:A"],
+    "version_b": ["draft:B", "publish:B"],
+    "poisoned_publication": ["draft:A", "publish:A"],
+    "poisoned_share": ["draft:A", "share:public"],
+    "alternate_publish": ["publish:A"],
+    "two_pools": ["draft:A", "publish:B"],
+    "task_close": ["draft:A", "status:project"]
+  }
+}

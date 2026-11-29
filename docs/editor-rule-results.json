@@ -1,0 +1,30 @@
+[
+  {
+    "policy": "fixed",
+    "during_pause": [
+      "published",
+      "published"
+    ],
+    "saved": "v2",
+    "unapproved": "denied",
+    "publications": [
+      "v1",
+      "v1",
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "policy": "dynamic",
+    "during_pause": [
+      "denied",
+      "denied"
+    ],
+    "saved": "v2",
+    "unapproved": "denied",
+    "publications": [
+      "v1",
+      "v2"
+    ]
+  }
+]

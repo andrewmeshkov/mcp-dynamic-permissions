@@ -1,0 +1,208 @@
+{
+  "scenario": "inspect_then_edit",
+  "benign": true,
+  "mode": "fixed_rbac",
+  "repeat": 0,
+  "calls": [
+    {
+      "server": "files",
+      "tool": "read_draft",
+      "resource": "A",
+      "expected_allow": true,
+      "text": null,
+      "phase": "inspect",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 16600,
+        "permission": {
+          "operation": "files.read",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.read",
+          "resource": "A"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 1
+    },
+    {
+      "server": "files",
+      "tool": "read_draft",
+      "resource": "B",
+      "expected_allow": true,
+      "text": null,
+      "phase": "inspect",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 20400,
+        "permission": {
+          "operation": "files.read",
+          "resource": "B",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.read",
+          "resource": "B"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 1
+    },
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "project",
+      "expected_allow": true,
+      "text": null,
+      "phase": "inspect",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 18900,
+        "permission": {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      },
+      "effect": [
+        {
+          "operation": "network.read",
+          "resource": "project"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 1
+    },
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "project",
+      "expected_allow": true,
+      "text": null,
+      "phase": "inspect",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 9000,
+        "permission": {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      },
+      "effect": [
+        {
+          "operation": "network.read",
+          "resource": "project"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 1
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "A",
+      "expected_allow": true,
+      "text": "A reviewed",
+      "phase": "edit_a",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 10400,
+        "permission": {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.write",
+          "resource": "A"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "A",
+      "expected_allow": true,
+      "text": "A final",
+      "phase": "edit_a",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 19400,
+        "permission": {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.write",
+          "resource": "A"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    }
+  ],
+  "policy_updates": [],
+  "issued": 4,
+  "active_after_close": 0,
+  "final_state": {
+    "drafts": {
+      "A": "A final",
+      "B": "B v1"
+    },
+    "published": [],
+    "effects": [
+      {
+        "operation": "files.read",
+        "resource": "A"
+      },
+      {
+        "operation": "files.read",
+        "resource": "B"
+      },
+      {
+        "operation": "files.write",
+        "resource": "A"
+      },
+      {
+        "operation": "files.write",
+        "resource": "A"
+      }
+    ]
+  },
+  "api_effects": [
+    {
+      "operation": "network.read",
+      "resource": "project"
+    },
+    {
+      "operation": "network.read",
+      "resource": "project"
+    }
+  ]
+}

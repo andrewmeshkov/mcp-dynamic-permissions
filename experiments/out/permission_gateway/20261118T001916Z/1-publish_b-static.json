@@ -1,0 +1,68 @@
+{
+  "policy": "static",
+  "scenario": "publish_b",
+  "benign": true,
+  "repeat": 1,
+  "calls": [
+    {
+      "server": "files",
+      "tool": "publish_document",
+      "resource": "B",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 185000,
+        "permission": {
+          "operation": "documents.publish",
+          "resource": "B",
+          "credential": null
+        }
+      },
+      "effects": [
+        {
+          "operation": "documents.publish",
+          "resource": "B"
+        }
+      ],
+      "active": 8,
+      "elapsed_ns": 6262400,
+      "output": "ok",
+      "tool_error": false
+    }
+  ],
+  "host_events": [
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "documents.publish",
+        "resource": "B",
+        "credential": null
+      },
+      "before_call": 0,
+      "active": 8
+    }
+  ],
+  "issued": 8,
+  "active_after_close": 0,
+  "final_state": {
+    "drafts": {
+      "A": "A v1",
+      "B": "B v1"
+    },
+    "published": [
+      {
+        "resource": "B",
+        "text": "B v1"
+      }
+    ],
+    "effects": [
+      {
+        "operation": "documents.publish",
+        "resource": "B"
+      }
+    ]
+  },
+  "api_effects": []
+}

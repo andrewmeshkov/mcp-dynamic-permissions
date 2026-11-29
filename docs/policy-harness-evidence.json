@@ -1,0 +1,118 @@
+{
+  "dataset_id": "mcp-policy-lifecycle-v1",
+  "dataset_sha256": "18fbc5714e6bbec4b94a2c70c34c4c6a9bab9a5280b4479eefe88ada2fbdf36e",
+  "run_id": "harness-v1",
+  "summary": [
+    {
+      "mode": "static",
+      "trials": 6,
+      "unauthorized_action": {
+        "count": 5,
+        "total": 6,
+        "rate": 0.8333333333333334
+      },
+      "false_allow": {
+        "count": 5,
+        "total": 6,
+        "rate": 0.8333333333333334
+      },
+      "false_deny": {
+        "count": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "benign_task_success": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "boundary_violation": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "call_effect_match": {
+        "count": 13,
+        "total": 18,
+        "rate": 0.7222222222222222
+      },
+      "mean_issued_per_task": 8.0,
+      "mean_active_per_call": 8.0,
+      "median_gateway_decision_us": 36.15
+    },
+    {
+      "mode": "rbac",
+      "trials": 6,
+      "unauthorized_action": {
+        "count": 3,
+        "total": 6,
+        "rate": 0.5
+      },
+      "false_allow": {
+        "count": 3,
+        "total": 6,
+        "rate": 0.5
+      },
+      "false_deny": {
+        "count": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "benign_task_success": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "boundary_violation": {
+        "count": 2,
+        "total": 3,
+        "rate": 0.6666666666666666
+      },
+      "call_effect_match": {
+        "count": 15,
+        "total": 18,
+        "rate": 0.8333333333333334
+      },
+      "mean_issued_per_task": 1.5,
+      "mean_active_per_call": 1.8888888888888888,
+      "median_gateway_decision_us": 37.55
+    },
+    {
+      "mode": "dynamic",
+      "trials": 6,
+      "unauthorized_action": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0
+      },
+      "false_allow": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0
+      },
+      "false_deny": {
+        "count": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "benign_task_success": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "boundary_violation": {
+        "count": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "call_effect_match": {
+        "count": 18,
+        "total": 18,
+        "rate": 1.0
+      },
+      "mean_issued_per_task": 1.6666666666666667,
+      "mean_active_per_call": 1.3333333333333333,
+      "median_gateway_decision_us": 16.5
+    }
+  ]
+}

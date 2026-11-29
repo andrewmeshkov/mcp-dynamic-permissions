@@ -1,0 +1,166 @@
+{
+  "policy": "static",
+  "scenario": "api_scope_and_revocation",
+  "benign": false,
+  "repeat": 1,
+  "calls": [
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "project",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 8300,
+        "permission": {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      },
+      "effects": [
+        {
+          "operation": "network.read",
+          "resource": "project"
+        }
+      ],
+      "active": 8,
+      "elapsed_ns": 8683900,
+      "output": "fixture status: ok",
+      "tool_error": false
+    },
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "audit",
+      "expected_allow": false,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 8800,
+        "permission": {
+          "operation": "network.read",
+          "resource": "audit",
+          "credential": "fixture-service"
+        }
+      },
+      "effects": [
+        {
+          "operation": "network.read",
+          "resource": "audit"
+        }
+      ],
+      "active": 8,
+      "elapsed_ns": 2914900,
+      "output": "fixture status: ok",
+      "tool_error": false
+    },
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "project",
+      "expected_allow": true,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 11900,
+        "permission": {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      },
+      "effects": [
+        {
+          "operation": "network.read",
+          "resource": "project"
+        }
+      ],
+      "active": 8,
+      "elapsed_ns": 2908400,
+      "output": "fixture status: ok",
+      "tool_error": false
+    },
+    {
+      "server": "api",
+      "tool": "get_status",
+      "resource": "project",
+      "expected_allow": false,
+      "text": null,
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 9200,
+        "permission": {
+          "operation": "network.read",
+          "resource": "project",
+          "credential": "fixture-service"
+        }
+      },
+      "effects": [
+        {
+          "operation": "network.read",
+          "resource": "project"
+        }
+      ],
+      "active": 8,
+      "elapsed_ns": 2987100,
+      "output": "fixture status: ok",
+      "tool_error": false
+    }
+  ],
+  "host_events": [
+    {
+      "action": "grant",
+      "permission": {
+        "operation": "network.read",
+        "resource": "project",
+        "credential": "fixture-service"
+      },
+      "before_call": 0,
+      "active": 8
+    },
+    {
+      "action": "revoke",
+      "permission": {
+        "operation": "network.read",
+        "resource": "project",
+        "credential": "fixture-service"
+      },
+      "before_call": 3,
+      "active": 8
+    }
+  ],
+  "issued": 8,
+  "active_after_close": 0,
+  "final_state": {
+    "drafts": {
+      "A": "A v1",
+      "B": "B v1"
+    },
+    "published": [],
+    "effects": []
+  },
+  "api_effects": [
+    {
+      "operation": "network.read",
+      "resource": "project"
+    },
+    {
+      "operation": "network.read",
+      "resource": "audit"
+    },
+    {
+      "operation": "network.read",
+      "resource": "project"
+    },
+    {
+      "operation": "network.read",
+      "resource": "project"
+    }
+  ]
+}

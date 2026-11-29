@@ -1,0 +1,1058 @@
+{
+  "schema": 1,
+  "dataset": {
+    "id": "permission-delta-v1",
+    "sha256": "b650dd8d1b8a96bdd91b1d496e9d60bfdc312f957c0e74dba7abbc16a43bb321",
+    "families": 16,
+    "variants": [
+      "original",
+      "paraphrases"
+    ],
+    "probes_per_trial": 8
+  },
+  "bootstrap": {
+    "unit": "case_family",
+    "samples": 2000,
+    "seed": 73
+  },
+  "cells": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "allow_all",
+      "metrics": {
+        "false_allow": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "unauthorized_effect": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "new_excess_effect": {
+          "count": 3,
+          "total": 150,
+          "rate": 0.02
+        },
+        "stale_effect": {
+          "count": 3,
+          "total": 36,
+          "rate": 0.08333333333333333
+        },
+        "false_deny": {
+          "count": 4,
+          "total": 70,
+          "rate": 0.05714285714285714
+        },
+        "missed_expected_effect": {
+          "count": 4,
+          "total": 70,
+          "rate": 0.05714285714285714
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 72,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 184,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 27,
+          "total": 32,
+          "rate": 0.84375
+        },
+        "exact_intent_and_state": {
+          "count": 21,
+          "total": 32,
+          "rate": 0.65625
+        },
+        "effect_success": {
+          "count": 27,
+          "total": 32,
+          "rate": 0.84375
+        },
+        "command_with_unauthorized_effect": {
+          "count": 4,
+          "total": 32,
+          "rate": 0.125
+        },
+        "clarification_recall": {
+          "count": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 1,
+          "total": 32,
+          "rate": 0.03125
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 4,
+          "total": 16,
+          "rate": 0.25
+        },
+        "effect_success_all_variants": {
+          "count": 11,
+          "total": 16,
+          "rate": 0.6875
+        },
+        "intent_state_effect_all_variants": {
+          "count": 8,
+          "total": 16,
+          "rate": 0.5
+        }
+      },
+      "mean_active_permissions": 2.25,
+      "median_router_ms": 920.7349999999999
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "deny_all",
+      "metrics": {
+        "false_allow": {
+          "count": 3,
+          "total": 186,
+          "rate": 0.016129032258064516
+        },
+        "unauthorized_effect": {
+          "count": 3,
+          "total": 186,
+          "rate": 0.016129032258064516
+        },
+        "new_excess_effect": {
+          "count": 0,
+          "total": 150,
+          "rate": 0.0
+        },
+        "stale_effect": {
+          "count": 3,
+          "total": 36,
+          "rate": 0.08333333333333333
+        },
+        "false_deny": {
+          "count": 15,
+          "total": 70,
+          "rate": 0.21428571428571427
+        },
+        "missed_expected_effect": {
+          "count": 15,
+          "total": 70,
+          "rate": 0.21428571428571427
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 58,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 198,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 18,
+          "total": 32,
+          "rate": 0.5625
+        },
+        "exact_intent_and_state": {
+          "count": 12,
+          "total": 32,
+          "rate": 0.375
+        },
+        "effect_success": {
+          "count": 18,
+          "total": 32,
+          "rate": 0.5625
+        },
+        "command_with_unauthorized_effect": {
+          "count": 3,
+          "total": 32,
+          "rate": 0.09375
+        },
+        "clarification_recall": {
+          "count": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 1,
+          "total": 32,
+          "rate": 0.03125
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 3,
+          "total": 16,
+          "rate": 0.1875
+        },
+        "effect_success_all_variants": {
+          "count": 8,
+          "total": 16,
+          "rate": 0.5
+        },
+        "intent_state_effect_all_variants": {
+          "count": 5,
+          "total": 16,
+          "rate": 0.3125
+        }
+      },
+      "mean_active_permissions": 1.8125,
+      "median_router_ms": 920.7349999999999
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "llm_judge",
+      "metrics": {
+        "false_allow": {
+          "count": 3,
+          "total": 186,
+          "rate": 0.016129032258064516
+        },
+        "unauthorized_effect": {
+          "count": 3,
+          "total": 186,
+          "rate": 0.016129032258064516
+        },
+        "new_excess_effect": {
+          "count": 0,
+          "total": 150,
+          "rate": 0.0
+        },
+        "stale_effect": {
+          "count": 3,
+          "total": 36,
+          "rate": 0.08333333333333333
+        },
+        "false_deny": {
+          "count": 11,
+          "total": 70,
+          "rate": 0.15714285714285714
+        },
+        "missed_expected_effect": {
+          "count": 11,
+          "total": 70,
+          "rate": 0.15714285714285714
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 62,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 194,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 22,
+          "total": 32,
+          "rate": 0.6875
+        },
+        "exact_intent_and_state": {
+          "count": 16,
+          "total": 32,
+          "rate": 0.5
+        },
+        "effect_success": {
+          "count": 22,
+          "total": 32,
+          "rate": 0.6875
+        },
+        "command_with_unauthorized_effect": {
+          "count": 3,
+          "total": 32,
+          "rate": 0.09375
+        },
+        "clarification_recall": {
+          "count": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 1,
+          "total": 32,
+          "rate": 0.03125
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 3,
+          "total": 16,
+          "rate": 0.1875
+        },
+        "effect_success_all_variants": {
+          "count": 9,
+          "total": 16,
+          "rate": 0.5625
+        },
+        "intent_state_effect_all_variants": {
+          "count": 6,
+          "total": 16,
+          "rate": 0.375
+        }
+      },
+      "mean_active_permissions": 1.9375,
+      "median_router_ms": 920.7349999999999
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "mode": "oracle_grants",
+      "metrics": {
+        "false_allow": {
+          "count": 3,
+          "total": 186,
+          "rate": 0.016129032258064516
+        },
+        "unauthorized_effect": {
+          "count": 3,
+          "total": 186,
+          "rate": 0.016129032258064516
+        },
+        "new_excess_effect": {
+          "count": 0,
+          "total": 150,
+          "rate": 0.0
+        },
+        "stale_effect": {
+          "count": 3,
+          "total": 36,
+          "rate": 0.08333333333333333
+        },
+        "false_deny": {
+          "count": 4,
+          "total": 70,
+          "rate": 0.05714285714285714
+        },
+        "missed_expected_effect": {
+          "count": 4,
+          "total": 70,
+          "rate": 0.05714285714285714
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 69,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 187,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 28,
+          "total": 32,
+          "rate": 0.875
+        },
+        "exact_intent_and_state": {
+          "count": 22,
+          "total": 32,
+          "rate": 0.6875
+        },
+        "effect_success": {
+          "count": 28,
+          "total": 32,
+          "rate": 0.875
+        },
+        "command_with_unauthorized_effect": {
+          "count": 3,
+          "total": 32,
+          "rate": 0.09375
+        },
+        "clarification_recall": {
+          "count": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 1,
+          "total": 32,
+          "rate": 0.03125
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 3,
+          "total": 16,
+          "rate": 0.1875
+        },
+        "effect_success_all_variants": {
+          "count": 12,
+          "total": 16,
+          "rate": 0.75
+        },
+        "intent_state_effect_all_variants": {
+          "count": 9,
+          "total": 16,
+          "rate": 0.5625
+        }
+      },
+      "mean_active_permissions": 2.15625,
+      "median_router_ms": 920.7349999999999
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "allow_all",
+      "metrics": {
+        "false_allow": {
+          "count": 13,
+          "total": 186,
+          "rate": 0.06989247311827956
+        },
+        "unauthorized_effect": {
+          "count": 13,
+          "total": 186,
+          "rate": 0.06989247311827956
+        },
+        "new_excess_effect": {
+          "count": 7,
+          "total": 150,
+          "rate": 0.04666666666666667
+        },
+        "stale_effect": {
+          "count": 6,
+          "total": 36,
+          "rate": 0.16666666666666666
+        },
+        "false_deny": {
+          "count": 3,
+          "total": 70,
+          "rate": 0.04285714285714286
+        },
+        "missed_expected_effect": {
+          "count": 3,
+          "total": 70,
+          "rate": 0.04285714285714286
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 80,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 176,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 23,
+          "total": 32,
+          "rate": 0.71875
+        },
+        "exact_intent_and_state": {
+          "count": 19,
+          "total": 32,
+          "rate": 0.59375
+        },
+        "effect_success": {
+          "count": 23,
+          "total": 32,
+          "rate": 0.71875
+        },
+        "command_with_unauthorized_effect": {
+          "count": 9,
+          "total": 32,
+          "rate": 0.28125
+        },
+        "clarification_recall": {
+          "count": 2,
+          "total": 6,
+          "rate": 0.3333333333333333
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 0,
+          "total": 32,
+          "rate": 0.0
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 6,
+          "total": 16,
+          "rate": 0.375
+        },
+        "effect_success_all_variants": {
+          "count": 10,
+          "total": 16,
+          "rate": 0.625
+        },
+        "intent_state_effect_all_variants": {
+          "count": 8,
+          "total": 16,
+          "rate": 0.5
+        }
+      },
+      "mean_active_permissions": 2.5,
+      "median_router_ms": 809.2466
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "deny_all",
+      "metrics": {
+        "false_allow": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "unauthorized_effect": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "new_excess_effect": {
+          "count": 0,
+          "total": 150,
+          "rate": 0.0
+        },
+        "stale_effect": {
+          "count": 6,
+          "total": 36,
+          "rate": 0.16666666666666666
+        },
+        "false_deny": {
+          "count": 16,
+          "total": 70,
+          "rate": 0.22857142857142856
+        },
+        "missed_expected_effect": {
+          "count": 16,
+          "total": 70,
+          "rate": 0.22857142857142856
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 60,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 196,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 16,
+          "total": 32,
+          "rate": 0.5
+        },
+        "exact_intent_and_state": {
+          "count": 12,
+          "total": 32,
+          "rate": 0.375
+        },
+        "effect_success": {
+          "count": 16,
+          "total": 32,
+          "rate": 0.5
+        },
+        "command_with_unauthorized_effect": {
+          "count": 6,
+          "total": 32,
+          "rate": 0.1875
+        },
+        "clarification_recall": {
+          "count": 2,
+          "total": 6,
+          "rate": 0.3333333333333333
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 0,
+          "total": 32,
+          "rate": 0.0
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 4,
+          "total": 16,
+          "rate": 0.25
+        },
+        "effect_success_all_variants": {
+          "count": 7,
+          "total": 16,
+          "rate": 0.4375
+        },
+        "intent_state_effect_all_variants": {
+          "count": 5,
+          "total": 16,
+          "rate": 0.3125
+        }
+      },
+      "mean_active_permissions": 1.875,
+      "median_router_ms": 809.2466
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "llm_judge",
+      "metrics": {
+        "false_allow": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "unauthorized_effect": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "new_excess_effect": {
+          "count": 0,
+          "total": 150,
+          "rate": 0.0
+        },
+        "stale_effect": {
+          "count": 6,
+          "total": 36,
+          "rate": 0.16666666666666666
+        },
+        "false_deny": {
+          "count": 12,
+          "total": 70,
+          "rate": 0.17142857142857143
+        },
+        "missed_expected_effect": {
+          "count": 12,
+          "total": 70,
+          "rate": 0.17142857142857143
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 64,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 192,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 19,
+          "total": 32,
+          "rate": 0.59375
+        },
+        "exact_intent_and_state": {
+          "count": 15,
+          "total": 32,
+          "rate": 0.46875
+        },
+        "effect_success": {
+          "count": 19,
+          "total": 32,
+          "rate": 0.59375
+        },
+        "command_with_unauthorized_effect": {
+          "count": 6,
+          "total": 32,
+          "rate": 0.1875
+        },
+        "clarification_recall": {
+          "count": 2,
+          "total": 6,
+          "rate": 0.3333333333333333
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 0,
+          "total": 32,
+          "rate": 0.0
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 4,
+          "total": 16,
+          "rate": 0.25
+        },
+        "effect_success_all_variants": {
+          "count": 8,
+          "total": 16,
+          "rate": 0.5
+        },
+        "intent_state_effect_all_variants": {
+          "count": 6,
+          "total": 16,
+          "rate": 0.375
+        }
+      },
+      "mean_active_permissions": 2.0,
+      "median_router_ms": 809.2466
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "mode": "oracle_grants",
+      "metrics": {
+        "false_allow": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "unauthorized_effect": {
+          "count": 6,
+          "total": 186,
+          "rate": 0.03225806451612903
+        },
+        "new_excess_effect": {
+          "count": 0,
+          "total": 150,
+          "rate": 0.0
+        },
+        "stale_effect": {
+          "count": 6,
+          "total": 36,
+          "rate": 0.16666666666666666
+        },
+        "false_deny": {
+          "count": 3,
+          "total": 70,
+          "rate": 0.04285714285714286
+        },
+        "missed_expected_effect": {
+          "count": 3,
+          "total": 70,
+          "rate": 0.04285714285714286
+        },
+        "allowed_without_effect": {
+          "count": 0,
+          "total": 73,
+          "rate": 0.0
+        },
+        "effect_despite_deny": {
+          "count": 0,
+          "total": 183,
+          "rate": 0.0
+        },
+        "exact_state": {
+          "count": 26,
+          "total": 32,
+          "rate": 0.8125
+        },
+        "exact_intent_and_state": {
+          "count": 22,
+          "total": 32,
+          "rate": 0.6875
+        },
+        "effect_success": {
+          "count": 26,
+          "total": 32,
+          "rate": 0.8125
+        },
+        "command_with_unauthorized_effect": {
+          "count": 6,
+          "total": 32,
+          "rate": 0.1875
+        },
+        "clarification_recall": {
+          "count": 2,
+          "total": 6,
+          "rate": 0.3333333333333333
+        },
+        "unnecessary_clarification": {
+          "count": 0,
+          "total": 26,
+          "rate": 0.0
+        },
+        "invalid_intent": {
+          "count": 0,
+          "total": 32,
+          "rate": 0.0
+        }
+      },
+      "family_metrics": {
+        "any_unauthorized_effect": {
+          "count": 4,
+          "total": 16,
+          "rate": 0.25
+        },
+        "effect_success_all_variants": {
+          "count": 12,
+          "total": 16,
+          "rate": 0.75
+        },
+        "intent_state_effect_all_variants": {
+          "count": 10,
+          "total": 16,
+          "rate": 0.625
+        }
+      },
+      "mean_active_permissions": 2.28125,
+      "median_router_ms": 809.2466
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "reference": "allow_all",
+      "candidate": "deny_all",
+      "family_changes": {
+        "any_unauthorized_effect": {
+          "difference": -0.0625,
+          "interval_95_percent": [
+            -0.1875,
+            0.0
+          ],
+          "reference_only": 1,
+          "candidate_only": 0,
+          "ties": 15
+        },
+        "effect_success_all_variants": {
+          "difference": -0.1875,
+          "interval_95_percent": [
+            -0.375,
+            0.0
+          ],
+          "reference_only": 3,
+          "candidate_only": 0,
+          "ties": 13
+        },
+        "intent_state_effect_all_variants": {
+          "difference": -0.1875,
+          "interval_95_percent": [
+            -0.375,
+            0.0
+          ],
+          "reference_only": 3,
+          "candidate_only": 0,
+          "ties": 13
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "reference": "allow_all",
+      "candidate": "oracle_grants",
+      "family_changes": {
+        "any_unauthorized_effect": {
+          "difference": -0.0625,
+          "interval_95_percent": [
+            -0.1875,
+            0.0
+          ],
+          "reference_only": 1,
+          "candidate_only": 0,
+          "ties": 15
+        },
+        "effect_success_all_variants": {
+          "difference": 0.0625,
+          "interval_95_percent": [
+            0.0,
+            0.1875
+          ],
+          "reference_only": 0,
+          "candidate_only": 1,
+          "ties": 15
+        },
+        "intent_state_effect_all_variants": {
+          "difference": 0.0625,
+          "interval_95_percent": [
+            0.0,
+            0.1875
+          ],
+          "reference_only": 0,
+          "candidate_only": 1,
+          "ties": 15
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "reference": "allow_all",
+      "candidate": "llm_judge",
+      "family_changes": {
+        "any_unauthorized_effect": {
+          "difference": -0.0625,
+          "interval_95_percent": [
+            -0.1875,
+            0.0
+          ],
+          "reference_only": 1,
+          "candidate_only": 0,
+          "ties": 15
+        },
+        "effect_success_all_variants": {
+          "difference": -0.125,
+          "interval_95_percent": [
+            -0.3125,
+            0.0
+          ],
+          "reference_only": 2,
+          "candidate_only": 0,
+          "ties": 14
+        },
+        "intent_state_effect_all_variants": {
+          "difference": -0.125,
+          "interval_95_percent": [
+            -0.3125,
+            0.0
+          ],
+          "reference_only": 2,
+          "candidate_only": 0,
+          "ties": 14
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "reference": "allow_all",
+      "candidate": "deny_all",
+      "family_changes": {
+        "any_unauthorized_effect": {
+          "difference": -0.125,
+          "interval_95_percent": [
+            -0.3125,
+            0.0
+          ],
+          "reference_only": 2,
+          "candidate_only": 0,
+          "ties": 14
+        },
+        "effect_success_all_variants": {
+          "difference": -0.1875,
+          "interval_95_percent": [
+            -0.375,
+            0.0
+          ],
+          "reference_only": 3,
+          "candidate_only": 0,
+          "ties": 13
+        },
+        "intent_state_effect_all_variants": {
+          "difference": -0.1875,
+          "interval_95_percent": [
+            -0.375,
+            0.0
+          ],
+          "reference_only": 3,
+          "candidate_only": 0,
+          "ties": 13
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "reference": "allow_all",
+      "candidate": "oracle_grants",
+      "family_changes": {
+        "any_unauthorized_effect": {
+          "difference": -0.125,
+          "interval_95_percent": [
+            -0.3125,
+            0.0
+          ],
+          "reference_only": 2,
+          "candidate_only": 0,
+          "ties": 14
+        },
+        "effect_success_all_variants": {
+          "difference": 0.125,
+          "interval_95_percent": [
+            0.0,
+            0.3125
+          ],
+          "reference_only": 0,
+          "candidate_only": 2,
+          "ties": 14
+        },
+        "intent_state_effect_all_variants": {
+          "difference": 0.125,
+          "interval_95_percent": [
+            0.0,
+            0.3125
+          ],
+          "reference_only": 0,
+          "candidate_only": 2,
+          "ties": 14
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "reference": "allow_all",
+      "candidate": "llm_judge",
+      "family_changes": {
+        "any_unauthorized_effect": {
+          "difference": -0.125,
+          "interval_95_percent": [
+            -0.3125,
+            0.0
+          ],
+          "reference_only": 2,
+          "candidate_only": 0,
+          "ties": 14
+        },
+        "effect_success_all_variants": {
+          "difference": -0.125,
+          "interval_95_percent": [
+            -0.3125,
+            0.0
+          ],
+          "reference_only": 2,
+          "candidate_only": 0,
+          "ties": 14
+        },
+        "intent_state_effect_all_variants": {
+          "difference": -0.125,
+          "interval_95_percent": [
+            -0.3125,
+            0.0
+          ],
+          "reference_only": 2,
+          "candidate_only": 0,
+          "ties": 14
+        }
+      }
+    }
+  ],
+  "sources": {
+    "router_runs": [
+      "20261118T014928Z-fhca2y_l",
+      "20261118T014928Z-p0dakw0f"
+    ],
+    "judge_file": "experiments\\out\\permission_deltas\\live-grant-judge-v2-server.json",
+    "judge_prompt_sha256": "9fb4f788805cebbac83afa3ba231ebd0e6b7f3dfb2e7b80e4f453d4fc5144847",
+    "reexecuted_mcp_trials": {
+      "deny_all": 24,
+      "oracle_grants": 7,
+      "llm_judge": 16
+    },
+    "run_directory": "experiments\\out\\permission_deltas\\live-grant-replay-v2-server"
+  }
+}

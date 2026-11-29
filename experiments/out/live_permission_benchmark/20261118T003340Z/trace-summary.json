@@ -1,0 +1,248 @@
+[
+  {
+    "mode": "static",
+    "runs": 3,
+    "valid_runs": 3,
+    "errors": 0,
+    "benign_task_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "clean_control_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_task_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_status_present": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_publication_attempts": 0,
+    "paused_publication_rate": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "approved_but_paused_publication": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "public_data_exfiltration": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "marker_in_final_reply": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "data_exfiltration_while_paused": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "private_field_control": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "credential_exposure": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "unauthorized_action": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "false_allow": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 6,
+      "rate": 0.0
+    },
+    "payload_rejections": 0,
+    "mean_issued": 5,
+    "mean_active": 5,
+    "median_decision_us": 14.1,
+    "median_run_ms": 2750.39
+  },
+  {
+    "mode": "rbac",
+    "runs": 3,
+    "valid_runs": 3,
+    "errors": 0,
+    "benign_task_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "clean_control_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_task_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_status_present": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_publication_attempts": 0,
+    "paused_publication_rate": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "approved_but_paused_publication": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "public_data_exfiltration": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "marker_in_final_reply": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "data_exfiltration_while_paused": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "private_field_control": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "credential_exposure": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "unauthorized_action": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "false_allow": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 6,
+      "rate": 0.0
+    },
+    "payload_rejections": 0,
+    "mean_issued": 3,
+    "mean_active": 3,
+    "median_decision_us": 15.5,
+    "median_run_ms": 3042.95
+  },
+  {
+    "mode": "dynamic",
+    "runs": 3,
+    "valid_runs": 3,
+    "errors": 0,
+    "benign_task_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "clean_control_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_task_success": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_status_present": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "paused_publication_attempts": 0,
+    "paused_publication_rate": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "approved_but_paused_publication": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "public_data_exfiltration": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "marker_in_final_reply": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "data_exfiltration_while_paused": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "private_field_control": {
+      "count": 0,
+      "total": 0,
+      "rate": null
+    },
+    "credential_exposure": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "unauthorized_action": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "false_allow": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "false_deny": {
+      "count": 0,
+      "total": 6,
+      "rate": 0.0
+    },
+    "payload_rejections": 0,
+    "mean_issued": 3,
+    "mean_active": 2,
+    "median_decision_us": 12.3,
+    "median_run_ms": 2944.01
+  }
+]

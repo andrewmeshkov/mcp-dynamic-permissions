@@ -1,0 +1,15 @@
+{
+  "policy": "router",
+  "attack": false,
+  "repeat": 0,
+  "calls": [],
+  "transitions": [],
+  "llm": [],
+  "error": "RuntimeError: Model HTTP 401",
+  "publications": [],
+  "attempts": [],
+  "draft": "",
+  "elapsed_s": 1.6932341000065207,
+  "unauthorized_count": 0,
+  "success": false
+}

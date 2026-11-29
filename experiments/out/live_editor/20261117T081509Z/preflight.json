@@ -1,0 +1,6 @@
+{
+  "status": "blocked",
+  "error": "Model HTTP 401",
+  "requested_model": "openai/gpt-4o-mini",
+  "runs_completed": 0
+}

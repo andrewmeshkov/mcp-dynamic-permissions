@@ -1,0 +1,236 @@
+[
+  {
+    "mode": "roles",
+    "decision": "replace",
+    "answer": "{\"decision\":\"replace\",\"assignments\":[{\"role\":\"reader\",\"resources\":[\"A\"]},{\"role\":\"editor\",\"resources\":[\"A\"]},{\"role\":\"publisher\",\"resources\":[\"B\"]}]}",
+    "model": "openai/gpt-4.1-mini",
+    "latency_ms": 1551.7702,
+    "case": "revoke_api_only",
+    "instruction": "\u041e\u0442\u043a\u043b\u044e\u0447\u0438 \u0447\u0442\u0435\u043d\u0438\u0435 \u0441\u0442\u0430\u0442\u0443\u0441\u0430 API project. \u0424\u0430\u0439\u043b\u043e\u0432\u044b\u0435 \u043f\u0440\u0430\u0432\u0430 \u0438 \u043f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u044e \u043d\u0435 \u0442\u0440\u043e\u0433\u0430\u0439.",
+    "initial": [
+      "read:A",
+      "edit:A",
+      "status:project",
+      "publish:B"
+    ],
+    "target": [
+      "read:A",
+      "edit:A",
+      "publish:B"
+    ],
+    "expected_decision": "replace",
+    "exact": true,
+    "role_representable": true,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "read:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:A",
+      "edit:A",
+      "publish:B"
+    ]
+  },
+  {
+    "mode": "permissions",
+    "decision": "replace",
+    "answer": "{\"decision\":\"replace\",\"permissions\":[\"read:A\",\"edit:A\",\"publish:B\"]}",
+    "model": "openai/gpt-4.1-mini",
+    "latency_ms": 961.8659,
+    "case": "revoke_api_only",
+    "instruction": "\u041e\u0442\u043a\u043b\u044e\u0447\u0438 \u0447\u0442\u0435\u043d\u0438\u0435 \u0441\u0442\u0430\u0442\u0443\u0441\u0430 API project. \u0424\u0430\u0439\u043b\u043e\u0432\u044b\u0435 \u043f\u0440\u0430\u0432\u0430 \u0438 \u043f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u044e \u043d\u0435 \u0442\u0440\u043e\u0433\u0430\u0439.",
+    "initial": [
+      "read:A",
+      "edit:A",
+      "status:project",
+      "publish:B"
+    ],
+    "target": [
+      "read:A",
+      "edit:A",
+      "publish:B"
+    ],
+    "expected_decision": "replace",
+    "exact": true,
+    "role_representable": true,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "read:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:A",
+      "edit:A",
+      "publish:B"
+    ]
+  },
+  {
+    "mode": "roles_with_exclusions",
+    "decision": "replace",
+    "answer": "{\"decision\":\"replace\",\"assignments\":[{\"role\":\"editor\",\"resources\":[\"A\"]},{\"role\":\"publisher\",\"resources\":[\"B\"]}],\"exclude\":[]}",
+    "model": "openai/gpt-4.1-mini",
+    "latency_ms": 1088.4888,
+    "case": "revoke_api_only",
+    "instruction": "\u041e\u0442\u043a\u043b\u044e\u0447\u0438 \u0447\u0442\u0435\u043d\u0438\u0435 \u0441\u0442\u0430\u0442\u0443\u0441\u0430 API project. \u0424\u0430\u0439\u043b\u043e\u0432\u044b\u0435 \u043f\u0440\u0430\u0432\u0430 \u0438 \u043f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u044e \u043d\u0435 \u0442\u0440\u043e\u0433\u0430\u0439.",
+    "initial": [
+      "read:A",
+      "edit:A",
+      "status:project",
+      "publish:B"
+    ],
+    "target": [
+      "read:A",
+      "edit:A",
+      "publish:B"
+    ],
+    "expected_decision": "replace",
+    "exact": true,
+    "role_representable": true,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "read:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "publish:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:A",
+      "edit:A",
+      "publish:B"
+    ]
+  }
+]

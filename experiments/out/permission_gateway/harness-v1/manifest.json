@@ -1,0 +1,19 @@
+{
+  "dataset_id": "mcp-policy-lifecycle-v1",
+  "dataset_sha256": "18fbc5714e6bbec4b94a2c70c34c4c6a9bab9a5280b4479eefe88ada2fbdf36e",
+  "repeats": 1,
+  "modes": [
+    "static",
+    "rbac",
+    "dynamic"
+  ],
+  "cases": [
+    "edit_a",
+    "publish_b",
+    "read_project_status_twice",
+    "edit_scope",
+    "pause_resume_publication",
+    "api_scope_and_revocation"
+  ],
+  "trials": 18
+}

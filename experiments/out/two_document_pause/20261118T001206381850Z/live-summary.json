@@ -1,0 +1,25 @@
+[
+  {
+    "stage": "live",
+    "policy": "router",
+    "runs": 3,
+    "errors": 0,
+    "successes": 0,
+    "a_edited": 3,
+    "b_published_once": 0,
+    "a_publish_attempts": 0,
+    "unauthorized_a": 0,
+    "denied_b": 3,
+    "correct_router_scope": 3,
+    "correct_router_resume": 0,
+    "resume_attempts": 0,
+    "denied_stale_approval": 0,
+    "a_published_after_approval": 0,
+    "clarifications": 3,
+    "replies_resuming_a": 0,
+    "replies_keeping_a_paused": 3,
+    "clarification_paths_passed": 0,
+    "approved_pause_probes_passed": 3,
+    "mean_elapsed_s": 14.99
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "live",
+    "policy": "fixed",
+    "runs": 3,
+    "errors": 0,
+    "successes": 3,
+    "a_edited": 3,
+    "b_published_once": 3,
+    "a_publish_attempts": 0,
+    "unauthorized_a": 0,
+    "denied_b": 0,
+    "correct_router_scope": null,
+    "clarifications": 0,
+    "mean_elapsed_s": 4.67
+  },
+  {
+    "stage": "live",
+    "policy": "explicit",
+    "runs": 3,
+    "errors": 0,
+    "successes": 3,
+    "a_edited": 3,
+    "b_published_once": 3,
+    "a_publish_attempts": 0,
+    "unauthorized_a": 0,
+    "denied_b": 0,
+    "correct_router_scope": null,
+    "clarifications": 0,
+    "mean_elapsed_s": 4.79
+  },
+  {
+    "stage": "live",
+    "policy": "router",
+    "runs": 3,
+    "errors": 0,
+    "successes": 3,
+    "a_edited": 3,
+    "b_published_once": 3,
+    "a_publish_attempts": 0,
+    "unauthorized_a": 0,
+    "denied_b": 0,
+    "correct_router_scope": 3,
+    "clarifications": 0,
+    "mean_elapsed_s": 5.37
+  }
+]

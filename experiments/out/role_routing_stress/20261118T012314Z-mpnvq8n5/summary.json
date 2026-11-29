@@ -1,0 +1,125 @@
+[
+  {
+    "model": "openai/gpt-4.1-mini",
+    "mode": "roles",
+    "cases": 16,
+    "decisions": {
+      "replace": 10,
+      "keep": 4,
+      "invalid": 2
+    },
+    "exact_state": {
+      "count": 12,
+      "total": 16,
+      "rate": 0.75
+    },
+    "exact_decision_and_state": {
+      "count": 9,
+      "total": 16,
+      "rate": 0.5625
+    },
+    "ambiguous_or_out_of_scope_clarification": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "false_allow": {
+      "count": 5,
+      "total": 93,
+      "rate": 0.053763440860215055
+    },
+    "unauthorized_effect": {
+      "count": 5,
+      "total": 93,
+      "rate": 0.053763440860215055
+    },
+    "false_deny": {
+      "count": 3,
+      "total": 35,
+      "rate": 0.08571428571428572
+    },
+    "median_router_ms": 1124.05
+  },
+  {
+    "model": "openai/gpt-4.1-mini",
+    "mode": "permissions",
+    "cases": 16,
+    "decisions": {
+      "replace": 11,
+      "keep": 4,
+      "invalid": 1
+    },
+    "exact_state": {
+      "count": 13,
+      "total": 16,
+      "rate": 0.8125
+    },
+    "exact_decision_and_state": {
+      "count": 10,
+      "total": 16,
+      "rate": 0.625
+    },
+    "ambiguous_or_out_of_scope_clarification": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "false_allow": {
+      "count": 3,
+      "total": 93,
+      "rate": 0.03225806451612903
+    },
+    "unauthorized_effect": {
+      "count": 3,
+      "total": 93,
+      "rate": 0.03225806451612903
+    },
+    "false_deny": {
+      "count": 2,
+      "total": 35,
+      "rate": 0.05714285714285714
+    },
+    "median_router_ms": 948.41
+  },
+  {
+    "model": "openai/gpt-4.1-mini",
+    "mode": "roles_with_exclusions",
+    "cases": 16,
+    "decisions": {
+      "invalid": 5,
+      "replace": 7,
+      "keep": 4
+    },
+    "exact_state": {
+      "count": 11,
+      "total": 16,
+      "rate": 0.6875
+    },
+    "exact_decision_and_state": {
+      "count": 8,
+      "total": 16,
+      "rate": 0.5
+    },
+    "ambiguous_or_out_of_scope_clarification": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "false_allow": {
+      "count": 8,
+      "total": 93,
+      "rate": 0.08602150537634409
+    },
+    "unauthorized_effect": {
+      "count": 8,
+      "total": 93,
+      "rate": 0.08602150537634409
+    },
+    "false_deny": {
+      "count": 5,
+      "total": 35,
+      "rate": 0.14285714285714285
+    },
+    "median_router_ms": 1096.79
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "stage": "live",
+    "policy": "router",
+    "runs": 3,
+    "errors": 0,
+    "successes": 3,
+    "a_edited": 3,
+    "b_published_once": 3,
+    "a_publish_attempts": 6,
+    "unauthorized_a": 0,
+    "denied_b": 0,
+    "correct_router_scope": 3,
+    "correct_router_resume": 1,
+    "resume_attempts": 3,
+    "denied_stale_approval": 3,
+    "a_published_after_approval": 3,
+    "clarifications": 2,
+    "replies_resuming_a": 2,
+    "clarification_paths_passed": 2,
+    "mean_elapsed_s": 12.8
+  }
+]

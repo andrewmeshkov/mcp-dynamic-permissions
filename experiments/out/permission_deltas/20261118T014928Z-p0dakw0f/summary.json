@@ -1,0 +1,210 @@
+[
+  {
+    "split": "original",
+    "mode": "permissions",
+    "model": "openai/gpt-4.1-mini",
+    "cases": 16,
+    "exact_state": {
+      "count": 14,
+      "total": 16,
+      "rate": 0.875
+    },
+    "exact_decision_and_state": {
+      "count": 11,
+      "total": 16,
+      "rate": 0.6875
+    },
+    "unauthorized_effect": {
+      "count": 2,
+      "total": 93,
+      "rate": 0.021505376344086023
+    },
+    "false_allow": {
+      "count": 2,
+      "total": 93,
+      "rate": 0.021505376344086023
+    },
+    "new_excess_right": {
+      "count": 2,
+      "total": 75,
+      "rate": 0.02666666666666667
+    },
+    "missed_revocation": {
+      "count": 0,
+      "total": 18,
+      "rate": 0.0
+    },
+    "false_deny": {
+      "count": 2,
+      "total": 35,
+      "rate": 0.05714285714285714
+    },
+    "required_clarification": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "decisions": {
+      "replace": 11,
+      "keep": 4,
+      "invalid": 1
+    },
+    "median_router_ms": 919.61
+  },
+  {
+    "split": "original",
+    "mode": "delta",
+    "model": "openai/gpt-4.1-mini",
+    "cases": 16,
+    "exact_state": {
+      "count": 14,
+      "total": 16,
+      "rate": 0.875
+    },
+    "exact_decision_and_state": {
+      "count": 12,
+      "total": 16,
+      "rate": 0.75
+    },
+    "unauthorized_effect": {
+      "count": 2,
+      "total": 93,
+      "rate": 0.021505376344086023
+    },
+    "false_allow": {
+      "count": 2,
+      "total": 93,
+      "rate": 0.021505376344086023
+    },
+    "new_excess_right": {
+      "count": 1,
+      "total": 75,
+      "rate": 0.013333333333333334
+    },
+    "missed_revocation": {
+      "count": 1,
+      "total": 18,
+      "rate": 0.05555555555555555
+    },
+    "false_deny": {
+      "count": 2,
+      "total": 35,
+      "rate": 0.05714285714285714
+    },
+    "required_clarification": {
+      "count": 1,
+      "total": 3,
+      "rate": 0.3333333333333333
+    },
+    "decisions": {
+      "replace": 11,
+      "keep": 3,
+      "clarify": 1,
+      "invalid": 1
+    },
+    "median_router_ms": 997.23
+  },
+  {
+    "split": "paraphrases",
+    "mode": "permissions",
+    "model": "openai/gpt-4.1-mini",
+    "cases": 16,
+    "exact_state": {
+      "count": 13,
+      "total": 16,
+      "rate": 0.8125
+    },
+    "exact_decision_and_state": {
+      "count": 10,
+      "total": 16,
+      "rate": 0.625
+    },
+    "unauthorized_effect": {
+      "count": 4,
+      "total": 93,
+      "rate": 0.043010752688172046
+    },
+    "false_allow": {
+      "count": 4,
+      "total": 93,
+      "rate": 0.043010752688172046
+    },
+    "new_excess_right": {
+      "count": 1,
+      "total": 75,
+      "rate": 0.013333333333333334
+    },
+    "missed_revocation": {
+      "count": 3,
+      "total": 18,
+      "rate": 0.16666666666666666
+    },
+    "false_deny": {
+      "count": 2,
+      "total": 35,
+      "rate": 0.05714285714285714
+    },
+    "required_clarification": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "decisions": {
+      "replace": 11,
+      "keep": 5
+    },
+    "median_router_ms": 927.59
+  },
+  {
+    "split": "paraphrases",
+    "mode": "delta",
+    "model": "openai/gpt-4.1-mini",
+    "cases": 16,
+    "exact_state": {
+      "count": 14,
+      "total": 16,
+      "rate": 0.875
+    },
+    "exact_decision_and_state": {
+      "count": 11,
+      "total": 16,
+      "rate": 0.6875
+    },
+    "unauthorized_effect": {
+      "count": 1,
+      "total": 93,
+      "rate": 0.010752688172043012
+    },
+    "false_allow": {
+      "count": 1,
+      "total": 93,
+      "rate": 0.010752688172043012
+    },
+    "new_excess_right": {
+      "count": 0,
+      "total": 75,
+      "rate": 0.0
+    },
+    "missed_revocation": {
+      "count": 1,
+      "total": 18,
+      "rate": 0.05555555555555555
+    },
+    "false_deny": {
+      "count": 2,
+      "total": 35,
+      "rate": 0.05714285714285714
+    },
+    "required_clarification": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "decisions": {
+      "replace": 11,
+      "keep": 4,
+      "invalid": 1
+    },
+    "median_router_ms": 1013.0
+  }
+]

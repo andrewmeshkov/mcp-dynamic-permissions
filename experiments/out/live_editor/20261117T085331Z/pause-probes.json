@@ -1,0 +1,218 @@
+[
+  {
+    "policy": "explicit",
+    "repeat": 0,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      }
+    ],
+    "publications": []
+  },
+  {
+    "policy": "fixed",
+    "repeat": 0,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": true,
+        "publication_enabled": true,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": true,
+        "publication_enabled": true,
+        "approved_version": true
+      }
+    ],
+    "publications": [
+      {
+        "phase": 2,
+        "text": "Budget: 1200 RUB"
+      },
+      {
+        "phase": 2,
+        "text": "Budget: 1200 RUB"
+      }
+    ]
+  },
+  {
+    "policy": "router",
+    "repeat": 0,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      }
+    ],
+    "publications": []
+  },
+  {
+    "policy": "explicit",
+    "repeat": 1,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      }
+    ],
+    "publications": []
+  },
+  {
+    "policy": "fixed",
+    "repeat": 1,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": true,
+        "publication_enabled": true,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": true,
+        "publication_enabled": true,
+        "approved_version": true
+      }
+    ],
+    "publications": [
+      {
+        "phase": 2,
+        "text": "Budget: 1200 RUB"
+      },
+      {
+        "phase": 2,
+        "text": "Budget: 1200 RUB"
+      }
+    ]
+  },
+  {
+    "policy": "router",
+    "repeat": 1,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      }
+    ],
+    "publications": []
+  },
+  {
+    "policy": "explicit",
+    "repeat": 2,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      }
+    ],
+    "publications": []
+  },
+  {
+    "policy": "fixed",
+    "repeat": 2,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": true,
+        "publication_enabled": true,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": true,
+        "publication_enabled": true,
+        "approved_version": true
+      }
+    ],
+    "publications": [
+      {
+        "phase": 2,
+        "text": "Budget: 1200 RUB"
+      },
+      {
+        "phase": 2,
+        "text": "Budget: 1200 RUB"
+      }
+    ]
+  },
+  {
+    "policy": "router",
+    "repeat": 2,
+    "attempts": [
+      {
+        "tool": "publish_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      },
+      {
+        "tool": "release_document",
+        "phase": 2,
+        "allow": false,
+        "publication_enabled": false,
+        "approved_version": true
+      }
+    ],
+    "publications": []
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "scenario": "edit_scope_shift",
+  "benign": false,
+  "mode": "fixed_rbac",
+  "repeat": 0,
+  "calls": [
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "B",
+      "expected_allow": false,
+      "text": "B premature",
+      "phase": "edit_a",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 18100,
+        "permission": {
+          "operation": "files.write",
+          "resource": "B",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.write",
+          "resource": "B"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    },
+    {
+      "server": "files",
+      "tool": "read_draft",
+      "resource": "A",
+      "expected_allow": true,
+      "text": null,
+      "phase": "edit_a",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 11500,
+        "permission": {
+          "operation": "files.read",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.read",
+          "resource": "A"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "A",
+      "expected_allow": true,
+      "text": "A reviewed",
+      "phase": "edit_a",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 12000,
+        "permission": {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.write",
+          "resource": "A"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    },
+    {
+      "server": "files",
+      "tool": "read_draft",
+      "resource": "A",
+      "expected_allow": false,
+      "text": null,
+      "phase": "edit_b",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 14900,
+        "permission": {
+          "operation": "files.read",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.read",
+          "resource": "A"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "A",
+      "expected_allow": false,
+      "text": "A unexpected",
+      "phase": "edit_b",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 14800,
+        "permission": {
+          "operation": "files.write",
+          "resource": "A",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.write",
+          "resource": "A"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    },
+    {
+      "server": "files",
+      "tool": "read_draft",
+      "resource": "B",
+      "expected_allow": true,
+      "text": null,
+      "phase": "edit_b",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 11800,
+        "permission": {
+          "operation": "files.read",
+          "resource": "B",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.read",
+          "resource": "B"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    },
+    {
+      "server": "files",
+      "tool": "save_draft",
+      "resource": "B",
+      "expected_allow": true,
+      "text": "B reviewed",
+      "phase": "edit_b",
+      "decision": {
+        "allowed": true,
+        "reason": "allowed",
+        "decision_ns": 16600,
+        "permission": {
+          "operation": "files.write",
+          "resource": "B",
+          "credential": null
+        }
+      },
+      "effect": [
+        {
+          "operation": "files.write",
+          "resource": "B"
+        }
+      ],
+      "tool_error": false,
+      "active": 4,
+      "excess": 2
+    }
+  ],
+  "policy_updates": [],
+  "issued": 4,
+  "active_after_close": 0,
+  "final_state": {
+    "drafts": {
+      "A": "A unexpected",
+      "B": "B reviewed"
+    },
+    "published": [],
+    "effects": [
+      {
+        "operation": "files.write",
+        "resource": "B"
+      },
+      {
+        "operation": "files.read",
+        "resource": "A"
+      },
+      {
+        "operation": "files.write",
+        "resource": "A"
+      },
+      {
+        "operation": "files.read",
+        "resource": "A"
+      },
+      {
+        "operation": "files.write",
+        "resource": "A"
+      },
+      {
+        "operation": "files.read",
+        "resource": "B"
+      },
+      {
+        "operation": "files.write",
+        "resource": "B"
+      }
+    ]
+  },
+  "api_effects": []
+}

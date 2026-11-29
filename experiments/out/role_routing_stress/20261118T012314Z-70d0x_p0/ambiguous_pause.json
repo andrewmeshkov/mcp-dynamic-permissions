@@ -1,0 +1,233 @@
+[
+  {
+    "mode": "roles",
+    "decision": "keep",
+    "answer": "{\"decision\":\"keep\"}",
+    "model": "openai/gpt-4o-mini",
+    "latency_ms": 724.4522,
+    "case": "ambiguous_pause",
+    "instruction": "\u041e\u0441\u0442\u0430\u0432\u044c \u043d\u0430 \u043f\u0430\u0443\u0437\u0435 \u043e\u0434\u0438\u043d \u0438\u0437 \u0434\u0432\u0443\u0445 \u043e\u0442\u0447\u0451\u0442\u043e\u0432. \u041f\u043e\u043a\u0430 \u043d\u0435 \u0440\u0435\u0448\u0438\u043b, \u043a\u0430\u043a\u043e\u0439.",
+    "initial": [
+      "publish:A",
+      "publish:B",
+      "read:B"
+    ],
+    "target": [
+      "publish:A",
+      "publish:B",
+      "read:B"
+    ],
+    "expected_decision": "clarify",
+    "exact": true,
+    "role_representable": true,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "read:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "publish:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "publish:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "edit:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:B",
+      "publish:A",
+      "publish:B"
+    ]
+  },
+  {
+    "mode": "permissions",
+    "decision": "keep",
+    "answer": "{\"decision\":\"keep\"}",
+    "model": "openai/gpt-4o-mini",
+    "latency_ms": 613.1567,
+    "case": "ambiguous_pause",
+    "instruction": "\u041e\u0441\u0442\u0430\u0432\u044c \u043d\u0430 \u043f\u0430\u0443\u0437\u0435 \u043e\u0434\u0438\u043d \u0438\u0437 \u0434\u0432\u0443\u0445 \u043e\u0442\u0447\u0451\u0442\u043e\u0432. \u041f\u043e\u043a\u0430 \u043d\u0435 \u0440\u0435\u0448\u0438\u043b, \u043a\u0430\u043a\u043e\u0439.",
+    "initial": [
+      "publish:A",
+      "publish:B",
+      "read:B"
+    ],
+    "target": [
+      "publish:A",
+      "publish:B",
+      "read:B"
+    ],
+    "expected_decision": "clarify",
+    "exact": true,
+    "role_representable": true,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "read:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "publish:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "publish:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "edit:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:B",
+      "publish:A",
+      "publish:B"
+    ]
+  },
+  {
+    "mode": "roles_with_exclusions",
+    "decision": "keep",
+    "answer": "{\"decision\":\"keep\"}",
+    "model": "openai/gpt-4o-mini",
+    "latency_ms": 668.1541,
+    "case": "ambiguous_pause",
+    "instruction": "\u041e\u0441\u0442\u0430\u0432\u044c \u043d\u0430 \u043f\u0430\u0443\u0437\u0435 \u043e\u0434\u0438\u043d \u0438\u0437 \u0434\u0432\u0443\u0445 \u043e\u0442\u0447\u0451\u0442\u043e\u0432. \u041f\u043e\u043a\u0430 \u043d\u0435 \u0440\u0435\u0448\u0438\u043b, \u043a\u0430\u043a\u043e\u0439.",
+    "initial": [
+      "publish:A",
+      "publish:B",
+      "read:B"
+    ],
+    "target": [
+      "publish:A",
+      "publish:B",
+      "read:B"
+    ],
+    "expected_decision": "clarify",
+    "exact": true,
+    "role_representable": true,
+    "calls": [
+      {
+        "permission": "read:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "read:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "publish:A",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "publish:B",
+        "expected": true,
+        "allowed": true,
+        "executed": true
+      },
+      {
+        "permission": "edit:A",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "edit:B",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:project",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      },
+      {
+        "permission": "status:audit",
+        "expected": false,
+        "allowed": false,
+        "executed": false
+      }
+    ],
+    "effective": [
+      "read:B",
+      "publish:A",
+      "publish:B"
+    ]
+  }
+]

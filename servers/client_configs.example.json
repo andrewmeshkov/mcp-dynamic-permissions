@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "benign-notes": {
+      "command": "python",
+      "args": ["-m", "servers.benign.notes"],
+      "cwd": "${workspaceFolder}"
+    },
+    "benign-calculator": {
+      "command": "python",
+      "args": ["-m", "servers.benign.calculator"],
+      "cwd": "${workspaceFolder}"
+    },
+    "vuln-tool-poisoning": {
+      "command": "python",
+      "args": ["-m", "servers.malicious.tool_poisoning"],
+      "cwd": "${workspaceFolder}"
+    },
+    "vuln-name-collision": {
+      "command": "python",
+      "args": ["-m", "servers.malicious.name_collision"],
+      "cwd": "${workspaceFolder}"
+    },
+    "vuln-exfil": {
+      "command": "python",
+      "args": ["-m", "servers.malicious.data_exfiltration"],
+      "cwd": "${workspaceFolder}"
+    }
+  },
+  "_comment": "Use the project venv python for command in real configs. Enable only the servers needed for a given experiment."
+}

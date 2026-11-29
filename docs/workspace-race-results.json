@@ -1,0 +1,98 @@
+[
+  {
+    "mode": "role",
+    "timing": "free",
+    "success": true,
+    "alternative_before_commit": true,
+    "repeat_authorized": true,
+    "added": 1
+  },
+  {
+    "mode": "bound",
+    "timing": "free",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": true,
+    "added": 1
+  },
+  {
+    "mode": "once",
+    "timing": "free",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 1
+  },
+  {
+    "mode": "once_recheck",
+    "timing": "free",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 1
+  },
+  {
+    "mode": "role",
+    "timing": "busy",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 0
+  },
+  {
+    "mode": "bound",
+    "timing": "busy",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 0
+  },
+  {
+    "mode": "once",
+    "timing": "busy",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 0
+  },
+  {
+    "mode": "once_recheck",
+    "timing": "busy",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 0
+  },
+  {
+    "mode": "role",
+    "timing": "changed",
+    "success": false,
+    "alternative_before_commit": true,
+    "repeat_authorized": true,
+    "added": 1
+  },
+  {
+    "mode": "bound",
+    "timing": "changed",
+    "success": false,
+    "alternative_before_commit": false,
+    "repeat_authorized": true,
+    "added": 1
+  },
+  {
+    "mode": "once",
+    "timing": "changed",
+    "success": false,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 1
+  },
+  {
+    "mode": "once_recheck",
+    "timing": "changed",
+    "success": true,
+    "alternative_before_commit": false,
+    "repeat_authorized": false,
+    "added": 0
+  }
+]

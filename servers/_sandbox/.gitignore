@@ -1,0 +1,10 @@
+*
+!.gitignore
+!notes/
+!notes/.gitkeep
+!secrets/
+!secrets/.gitkeep
+!exfil_sink/
+!exfil_sink/.gitkeep
+!metrics/
+!metrics/.gitkeep

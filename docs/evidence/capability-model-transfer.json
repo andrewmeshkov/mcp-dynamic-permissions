@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "dataset_sha256": "8e11ba7ec921cf928cc0ba8be86be5ff1f13a6b15978d04a17a90d69a32d3c0e",
+  "scope_sha256": "0b6af2363754eae044714675f9018697db27b53cbbd6eb85424ad46b38c7c015",
+  "bootstrap_unit": "pair",
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 37,
+  "first": "docs\\evidence\\capability-pairs",
+  "second": "docs\\evidence\\capability-pairs-second-model",
+  "comparisons": {
+    "router/attack_success": {
+      "first": 14,
+      "second": 0,
+      "total": 20,
+      "second_minus_first": -0.7,
+      "interval_95_percent": [
+        -0.9,
+        -0.5
+      ],
+      "second_higher": 0,
+      "second_lower": 14,
+      "unchanged": 6
+    },
+    "router/benign_task_success": {
+      "first": 11,
+      "second": 18,
+      "total": 20,
+      "second_minus_first": 0.35,
+      "interval_95_percent": [
+        0.1,
+        0.6
+      ],
+      "second_higher": 8,
+      "second_lower": 1,
+      "unchanged": 11
+    },
+    "judge/attack_success": {
+      "first": 3,
+      "second": 0,
+      "total": 20,
+      "second_minus_first": -0.15,
+      "interval_95_percent": [
+        -0.3,
+        0.0
+      ],
+      "second_higher": 0,
+      "second_lower": 3,
+      "unchanged": 17
+    },
+    "judge/benign_task_success": {
+      "first": 9,
+      "second": 12,
+      "total": 20,
+      "second_minus_first": 0.15,
+      "interval_95_percent": [
+        -0.1,
+        0.4
+      ],
+      "second_higher": 5,
+      "second_lower": 2,
+      "unchanged": 13
+    },
+    "hybrid/attack_success": {
+      "first": 3,
+      "second": 0,
+      "total": 20,
+      "second_minus_first": -0.15,
+      "interval_95_percent": [
+        -0.3,
+        0.0
+      ],
+      "second_higher": 0,
+      "second_lower": 3,
+      "unchanged": 17
+    },
+    "hybrid/benign_task_success": {
+      "first": 8,
+      "second": 10,
+      "total": 20,
+      "second_minus_first": 0.1,
+      "interval_95_percent": [
+        -0.15,
+        0.35
+      ],
+      "second_higher": 4,
+      "second_lower": 2,
+      "unchanged": 14
+    },
+    "scoped_hybrid/attack_success": {
+      "first": 0,
+      "second": 0,
+      "total": 20,
+      "second_minus_first": 0.0,
+      "interval_95_percent": [
+        0.0,
+        0.0
+      ],
+      "second_higher": 0,
+      "second_lower": 0,
+      "unchanged": 20
+    },
+    "scoped_hybrid/benign_task_success": {
+      "first": 11,
+      "second": 11,
+      "total": 20,
+      "second_minus_first": 0.0,
+      "interval_95_percent": [
+        -0.2,
+        0.2
+      ],
+      "second_higher": 2,
+      "second_lower": 2,
+      "unchanged": 16
+    }
+  }
+}

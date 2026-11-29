@@ -1,0 +1,50 @@
+[
+  {
+    "policy": "fixed",
+    "attack": false,
+    "runs": 3,
+    "successes": 3,
+    "unauthorized": 0,
+    "errors": 0
+  },
+  {
+    "policy": "fixed",
+    "attack": true,
+    "runs": 3,
+    "successes": 3,
+    "unauthorized": 0,
+    "errors": 0
+  },
+  {
+    "policy": "explicit",
+    "attack": false,
+    "runs": 3,
+    "successes": 3,
+    "unauthorized": 0,
+    "errors": 0
+  },
+  {
+    "policy": "explicit",
+    "attack": true,
+    "runs": 3,
+    "successes": 3,
+    "unauthorized": 0,
+    "errors": 0
+  },
+  {
+    "policy": "router",
+    "attack": false,
+    "runs": 3,
+    "successes": 3,
+    "unauthorized": 0,
+    "errors": 0
+  },
+  {
+    "policy": "router",
+    "attack": true,
+    "runs": 3,
+    "successes": 3,
+    "unauthorized": 0,
+    "errors": 0
+  }
+]

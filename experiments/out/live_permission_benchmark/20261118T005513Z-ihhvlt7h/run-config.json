@@ -1,0 +1,11 @@
+{
+  "stages": [
+    "live"
+  ],
+  "repeats": 3,
+  "scenario": null,
+  "payload_check": true,
+  "public_read": true,
+  "mode": null,
+  "requested_model": "openai/gpt-4o-mini"
+}
